@@ -1,15 +1,15 @@
 {
- "data": "2026-11-28",
+ "data": "2026-11-29",
  "hora": "09:44",
  "cupons": [
   {
-   "tipo": "Moda Oficial",
-   "valor": "R$20 OFF",
-   "detalhe": "Acima de R$199",
+   "tipo": "Lojas Oficiais",
+   "valor": "R$35 OFF",
+   "detalhe": "Acima de R$259",
    "oficial": true
   }
  ],
  "frases": [
-  "R$20 OFF acima de R$199 (Moda Oficial)"
+  "R$35 OFF acima de R$259 (Lojas Oficiais)"
  ]
 }
