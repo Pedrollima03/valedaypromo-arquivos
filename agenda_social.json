@@ -2,6 +2,20 @@
  "dia": "2026-11-30",
  "itens": [
   {
+   "hora": "09:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-11-30/story-0900.jpg"
+   ]
+  },
+  {
+   "hora": "11:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-11-30/story-1100.jpg"
+   ]
+  },
+  {
    "hora": "12:00",
    "tipo": "carrossel",
    "urls": [
@@ -17,20 +31,6 @@
    "legenda": "Segunda pede um cantinho novo, e esses 6 gadgets úteis dão conta do recado 💻✨\n\n💼 Capa de couro multiuso, serve em notebook de 13 a 16 polegadas e ainda vira suporte\n🪐 Projetor luz noturna led, o teto do quarto vira céu estrelado\n🔊 Caixa de som, sua playlist acompanha o café e a faxina\n☀️ Luminária solar para jardim, formato de casinha e à prova d'água\n⌚ Smartwatch ultra esportivo, atende chamada direto no pulso\n🛏️ Mesa portátil dobrável, com gaveta e porta copo pra trabalhar da cama\n\nSeparei tudo na Shopee pra quem curte tecnologia que ajuda no dia a dia 📱\n\nOs outros achados ficam no nosso grupo Vale Day Promo Ofertas, é só procurar no perfil @valedaypromo 💚\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#achadinhosdodia #tecnologia #tecnologiautil #techbrasil"
   },
   {
-   "hora": "09:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-11-30/story-0900.jpg"
-   ]
-  },
-  {
-   "hora": "11:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-11-30/story-1100.jpg"
-   ]
-  },
-  {
    "hora": "12:15",
    "tipo": "story",
    "urls": [
@@ -38,10 +38,24 @@
    ]
   },
   {
+   "hora": "13:45",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-11-30/story-grupo-1345.jpg"
+   ]
+  },
+  {
    "hora": "15:00",
    "tipo": "story",
    "urls": [
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-11-30/story-1500.jpg"
+   ]
+  },
+  {
+   "hora": "16:30",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-11-30/story-grupo-1630.jpg"
    ]
   },
   {
