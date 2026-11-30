@@ -1,75 +1,75 @@
 {
- "data": "2026-11-29",
- "data_texto": "29/11 às 07h",
+ "data": "2026-11-30",
+ "data_texto": "30/11 às 07h",
  "aviso": "🖤 BLACK FRIDAY: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-29-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-29-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-29-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-29-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-29-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Soundbar Amvox Asb 0201 Wireless Bluetooth 200w Bivolt Preto",
-   "preco": 499.9,
-   "preco_antigo": 2469.0,
-   "desconto": 80,
+   "titulo": "Smartphone K52 4g Tela 6.6'' 64 Gb 3gb Ram Verde LG",
+   "preco": 590.73,
+   "preco_antigo": 1099.0,
+   "desconto": 46,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/soundbar-amvox-asb-0201-wireless-bluetooth-200w-bivolt-preto/p/MLB23426242?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_861326-MLA99570752050_122025-AB.jpg"
+   "link": "https://www.mercadolivre.com.br/smartphone-k52-4g-tela-66-64-gb-3gb-ram-verde-lg/p/MLB16951106?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_733054-MLA99533129190_122025-E.jpg"
   },
   {
    "n": 2,
-   "titulo": "Forno Elétrico De Bancada Nardelli 60 Black 60 Litros Cor Preto",
-   "preco": 479.9,
-   "preco_antigo": 1550.0,
-   "desconto": 69,
+   "titulo": "Kit 20 Potes 500ml Transparente Marmita Fitness Bpa Free Reutilizável Tampa Hermética…",
+   "preco": 37.04,
+   "preco_antigo": 65.9,
+   "desconto": 44,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/forno-eletrico-de-bancada-nardelli-60-black-60-litros-cor-preto/p/MLB18640231?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_979436-MLA99380972226_112025-AB.jpg"
+   "link": "https://www.mercadolivre.com.br/kit-20-potes-500ml-transparente-marmita-fitness-bpa-free-reutilizavel-tampa-hermetica-micro-e-freezer-mantimentos-ponte-lar-utilidades/p/MLB32030523?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_687195-MLA113406769010_072026-E.jpg"
   },
   {
    "n": 3,
-   "titulo": "Kit 2 Toalhas Bebê Com Capuz 70x70 Fralda Soft Algodão",
-   "preco": 70.99,
-   "preco_antigo": 149.9,
-   "desconto": 53,
+   "titulo": "Caixa de Som PartyBox Encore Essencial 2 JBL - Preta",
+   "preco": 1259.0,
+   "preco_antigo": 2500.0,
+   "desconto": 50,
    "loja_nome": "Mercado Livre",
-   "link": "https://produto.mercadolivre.com.br/MLB-5731673834-kit-2-toalhas-beb-com-capuz-70x70-fralda-soft-algodo-_JM?matt_word=valedaymamaes&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_889269-MLB118057220991_092026-AB-kit-2-toalhas-beb-com-capuz-70x70-fralda-soft-algodo.jpg"
+   "link": "https://www.mercadolivre.com.br/caixa-de-som-partybox-encore-essencial-2-jbl-preta/p/MLB79759975?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_732031-MLA116606769276_092026-AB.jpg"
   },
   {
    "n": 4,
-   "titulo": "Fralda Pom Pom Protek Proteção de Mãe G 68 Unidades",
-   "preco": 45.33,
-   "preco_antigo": 77.36,
-   "desconto": 41,
+   "titulo": "Purificador Hidrofiltros Facile C3 Água Natural Selo Inmetro Preto",
+   "preco": 111.68,
+   "preco_antigo": 165.83,
+   "desconto": 33,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/fralda-pom-pom-protek-protecao-de-mae-g-68-unidades/p/MLB19516361?matt_word=valedaymamaes&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_684445-MLA99450736120_112025-AB.jpg"
+   "link": "https://www.mercadolivre.com.br/purificador-hidrofiltros-facile-c3-agua-natural-selo-inmetro-preto/p/MLB23487354?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_894907-MLA112423102796_062026-E.jpg"
   }
  ]
 }
