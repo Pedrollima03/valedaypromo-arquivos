@@ -1,15 +1,15 @@
 {
- "data": "2026-11-29",
+ "data": "2026-11-30",
  "hora": "09:44",
  "cupons": [
   {
-   "tipo": "Lojas Oficiais",
-   "valor": "R$35 OFF",
-   "detalhe": "Acima de R$259",
-   "oficial": true
+   "tipo": "Tecnologia",
+   "valor": "R$50 OFF",
+   "detalhe": "Acima de R$450",
+   "oficial": false
   }
  ],
  "frases": [
-  "R$35 OFF acima de R$259 (Lojas Oficiais)"
+  "R$50 OFF acima de R$450 (Tecnologia)"
  ]
 }
