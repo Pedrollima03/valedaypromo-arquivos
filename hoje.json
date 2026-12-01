@@ -1,75 +1,75 @@
 {
- "data": "2026-11-30",
- "data_texto": "30/11 às 07h",
- "aviso": "🖤 BLACK FRIDAY: <b>ofertas novas</b> o dia todo nos grupos",
+ "data": "2026-12-01",
+ "data_texto": "01/12 às 07h",
+ "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-11-30-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Smartphone K52 4g Tela 6.6'' 64 Gb 3gb Ram Verde LG",
-   "preco": 590.73,
-   "preco_antigo": 1099.0,
-   "desconto": 46,
+   "titulo": "Caixa de Som AIWA Boombox Plus 200W Bivolt AWS-BBS-01-B",
+   "preco": 1459.0,
+   "preco_antigo": 3563.0,
+   "desconto": 59,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/smartphone-k52-4g-tela-66-64-gb-3gb-ram-verde-lg/p/MLB16951106?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_733054-MLA99533129190_122025-E.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB46439669?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_853211-MLA89578985576_082025-E.jpg"
   },
   {
    "n": 2,
-   "titulo": "Kit 20 Potes 500ml Transparente Marmita Fitness Bpa Free Reutilizável Tampa Hermética…",
-   "preco": 37.04,
-   "preco_antigo": 65.9,
-   "desconto": 44,
+   "titulo": "Smart Tv Philco 65 P65cga Qled Mini Led Quantum 4k Uhd Google Tv Wifi Bluetooth 110/220v",
+   "preco": 3349.0,
+   "preco_antigo": 6699.0,
+   "desconto": 50,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/kit-20-potes-500ml-transparente-marmita-fitness-bpa-free-reutilizavel-tampa-hermetica-micro-e-freezer-mantimentos-ponte-lar-utilidades/p/MLB32030523?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_687195-MLA113406769010_072026-E.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB67689992?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_658883-MLA110129502465_042026-E.jpg"
   },
   {
    "n": 3,
-   "titulo": "Caixa de Som PartyBox Encore Essencial 2 JBL - Preta",
-   "preco": 1259.0,
+   "titulo": "Lavadora e Aspirador de Piso Sem Fio Forestory 3 em 1 com Secagem Automática",
+   "preco": 1138.0,
    "preco_antigo": 2500.0,
-   "desconto": 50,
+   "desconto": 54,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/caixa-de-som-partybox-encore-essencial-2-jbl-preta/p/MLB79759975?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_732031-MLA116606769276_092026-AB.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB80484025?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_785323-MLA119245754441_102026-E.jpg"
   },
   {
    "n": 4,
-   "titulo": "Purificador Hidrofiltros Facile C3 Água Natural Selo Inmetro Preto",
-   "preco": 111.68,
-   "preco_antigo": 165.83,
-   "desconto": 33,
+   "titulo": "Smart tv pro lg 50'' 4k ultra hd ai 50un85c",
+   "preco": 2499.0,
+   "preco_antigo": 3999.0,
+   "desconto": 38,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/purificador-hidrofiltros-facile-c3-agua-natural-selo-inmetro-preto/p/MLB23487354?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_894907-MLA112423102796_062026-E.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB74962073?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_837435-MLA116824598567_082026-E.jpg"
   }
  ]
 }
