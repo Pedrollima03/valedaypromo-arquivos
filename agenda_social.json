@@ -2,6 +2,20 @@
  "dia": "2026-12-01",
  "itens": [
   {
+   "hora": "09:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-0900.jpg"
+   ]
+  },
+  {
+   "hora": "11:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-1100.jpg"
+   ]
+  },
+  {
    "hora": "12:00",
    "tipo": "carrossel",
    "urls": [
@@ -17,20 +31,6 @@
    "legenda": "Dezembro chegou, e a mesa posta da ceia já pode começar por essas 6 peças 🎄🍽️\n\n✨ Toalha jacquard luxo, tecido grosso com brilho elegante\n🍽️ Jogo americano redondo, um lugar marcado pra cada convidado\n💡 Lustre pendente led, dourado e quadrado pra iluminar o jantar\n🎅 Trilho de mesa natalino, veste o centro da mesa na noite da ceia\n🥣 Tigela natalina cerâmica, 480ml pra caldo, sopa ou sobremesa\n🪑 Cadeiras estofadas veludo, kit com 2 pra conversa ir longe\n\nEscolhi tudo na Shopee pensando em quem vai receber a família em casa 🥂\n\nOs outros achados ficam no nosso grupo Vale Day Promo Casa, é só procurar no perfil @valedaypromo 💚\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#casabonita #mesaposta #mesadejantar #receberemcasa"
   },
   {
-   "hora": "09:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-0900.jpg"
-   ]
-  },
-  {
-   "hora": "11:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-1100.jpg"
-   ]
-  },
-  {
    "hora": "12:15",
    "tipo": "story",
    "urls": [
@@ -38,10 +38,24 @@
    ]
   },
   {
+   "hora": "13:45",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-grupo-1345.jpg"
+   ]
+  },
+  {
    "hora": "15:00",
    "tipo": "story",
    "urls": [
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-1500.jpg"
+   ]
+  },
+  {
+   "hora": "16:30",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-grupo-1630.jpg"
    ]
   },
   {
