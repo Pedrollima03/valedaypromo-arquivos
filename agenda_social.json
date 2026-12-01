@@ -2,20 +2,6 @@
  "dia": "2026-12-01",
  "itens": [
   {
-   "hora": "09:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-0900.jpg"
-   ]
-  },
-  {
-   "hora": "11:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-1100.jpg"
-   ]
-  },
-  {
    "hora": "12:00",
    "tipo": "carrossel",
    "urls": [
@@ -28,7 +14,21 @@
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/slide-07.jpg",
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/slide-08.jpg"
    ],
-   "legenda": "Já sentiu aquela vontade imensa de ter a sala de jantar exata daquela pasta de inspiração que você vive olhando 🍽️✨\n\n✨ Toalha jacquard luxo para vestir sua mesa com um caimento impecável\n🍽️ Jogo americano redondo para emoldurar seus pratos com charme\n🕯️ Lustre pendente led para banhar suas refeições em uma luz acolhedora\n🎄 Trilho de mesa natalino para trazer a magia das festas para o centro da casa\n🥣 Tigela natalina cerâmica para servir suas receitas com aquele toque aconchegante\n🪑 Cadeiras estofadas veludo para abraçar quem você ama por horas à mesa\n\nPense na sensação de ouvir os elogios dos convidados enquanto você serve um jantar especial na sua casa dos sonhos. Para quem ama montar uma bela mesa posta, esses achadinhos da Shopee deixam tudo pronto para receber.\n\nPara garantir os seus achados, entra no nosso grupo Vale Day Promo Casa, que é só procurar no perfil @valedaypromo.\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#casabonita #mesaposta #mesadejantar #receberemcasa"
+   "legenda": "Dezembro chegou, e a mesa posta da ceia já pode começar por essas 6 peças 🎄🍽️\n\n✨ Toalha jacquard luxo, tecido grosso com brilho elegante\n🍽️ Jogo americano redondo, um lugar marcado pra cada convidado\n💡 Lustre pendente led, dourado e quadrado pra iluminar o jantar\n🎅 Trilho de mesa natalino, veste o centro da mesa na noite da ceia\n🥣 Tigela natalina cerâmica, 480ml pra caldo, sopa ou sobremesa\n🪑 Cadeiras estofadas veludo, kit com 2 pra conversa ir longe\n\nEscolhi tudo na Shopee pensando em quem vai receber a família em casa 🥂\n\nOs outros achados ficam no nosso grupo Vale Day Promo Casa, é só procurar no perfil @valedaypromo 💚\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#casabonita #mesaposta #mesadejantar #receberemcasa"
+  },
+  {
+   "hora": "09:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-0900.jpg"
+   ]
+  },
+  {
+   "hora": "11:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-01/story-1100.jpg"
+   ]
   },
   {
    "hora": "12:15",
