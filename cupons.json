@@ -1,18 +1,11 @@
 {
- "data": "2026-12-01",
- "hora": "22:25",
+ "data": "2026-12-02",
+ "hora": "09:15",
  "cupons": [
   {
    "tipo": "Todas as Lojas",
    "valor": "20% de cashback",
    "detalhe": "Até R$20",
-   "selecionados": false,
-   "oficial": false
-  },
-  {
-   "tipo": "Todas as Lojas",
-   "valor": "R$30 OFF",
-   "detalhe": "Acima de R$299",
    "selecionados": false,
    "oficial": false
   },
@@ -40,7 +33,6 @@
  ],
  "frases": [
   "20% de cashback até R$20 (Todas as Lojas)",
-  "R$30 OFF acima de R$299 (Todas as Lojas)",
   "20% de cashback até R$20 (Lojas Oficiais)",
   "R$20 OFF acima de R$199 (Moda Oficial)",
   "R$50 OFF acima de R$450 (Tecnologia)"
