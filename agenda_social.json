@@ -2,6 +2,20 @@
  "dia": "2026-12-02",
  "itens": [
   {
+   "hora": "09:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-02/story-0900.jpg"
+   ]
+  },
+  {
+   "hora": "11:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-02/story-1100.jpg"
+   ]
+  },
+  {
    "hora": "12:00",
    "tipo": "carrossel",
    "urls": [
@@ -17,20 +31,6 @@
    "legenda": "Penteadeira com cara de camarim e cabelo pronto em poucos minutos, olha esses 6 achados 💄\n\n💡 Espelho led portátil com 3 tons de luz pra fazer a make em qualquer canto\n🌸 Miniaturas Brand Collection pra levar seu cheiro favorito na bolsa\n🌊 Prancha triondas pra ondas de salão sem sair de casa\n💨 Escova rotativa elétrica que seca e modela de uma vez só\n⭐ Luz de camarim com 10 lâmpadas led que cola direto no espelho\n🎁 Kit presente inspiração pra acertar no amigo secreto de dezembro\n\nSeparei tudo na Shopee pensando em quem ama se arrumar sem perder tempo 💖\n\nOs outros achados do dia ficam no nosso grupo Vale Day Promo Ofertas, é só procurar no perfil @valedaypromo 💜\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#achadinhosdodia #belezafeminina #autocuidado #makeup"
   },
   {
-   "hora": "09:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-02/story-0900.jpg"
-   ]
-  },
-  {
-   "hora": "11:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-02/story-1100.jpg"
-   ]
-  },
-  {
    "hora": "12:15",
    "tipo": "story",
    "urls": [
@@ -38,10 +38,24 @@
    ]
   },
   {
+   "hora": "13:45",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-02/story-grupo-1345.jpg"
+   ]
+  },
+  {
    "hora": "15:00",
    "tipo": "story",
    "urls": [
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-02/story-1500.jpg"
+   ]
+  },
+  {
+   "hora": "16:30",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-02/story-grupo-1630.jpg"
    ]
   },
   {
