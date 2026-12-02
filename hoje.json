@@ -1,75 +1,75 @@
 {
- "data": "2026-12-01",
- "data_texto": "01/12 às 07h",
+ "data": "2026-12-02",
+ "data_texto": "02/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-01-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Caixa de Som AIWA Boombox Plus 200W Bivolt AWS-BBS-01-B",
-   "preco": 1459.0,
-   "preco_antigo": 3563.0,
-   "desconto": 59,
+   "titulo": "Toalha Banho Infantil Grande Fralda Com Capuz 100% Algodão",
+   "preco": 51.22,
+   "preco_antigo": 71.15,
+   "desconto": 28,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB46439669?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_853211-MLA89578985576_082025-E.jpg"
+   "link": "https://produto.mercadolivre.com.br/MLB-3363160355?matt_word=valedaymamaes&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_940867-MLB117728271996_102026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Smart Tv Philco 65 P65cga Qled Mini Led Quantum 4k Uhd Google Tv Wifi Bluetooth 110/220v",
-   "preco": 3349.0,
-   "preco_antigo": 6699.0,
-   "desconto": 50,
+   "titulo": "Monster S310 Alto-falante Portátil Sem Fio Com Bluetooth ,24 Horas de Reprodução, Caixa…",
+   "preco": 158.99,
+   "preco_antigo": 500.0,
+   "desconto": 68,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB67689992?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_658883-MLA110129502465_042026-E.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB29516450?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_906926-MLA99469429282_112025-AB.jpg"
   },
   {
    "n": 3,
-   "titulo": "Lavadora e Aspirador de Piso Sem Fio Forestory 3 em 1 com Secagem Automática",
-   "preco": 1138.0,
-   "preco_antigo": 2500.0,
-   "desconto": 54,
+   "titulo": "Batedeira Mondial Prática B-44",
+   "preco": 87.36,
+   "preco_antigo": 154.9,
+   "desconto": 44,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB80484025?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_785323-MLA119245754441_102026-E.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB16016316?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_877834-MLA99469550350_112025-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Smart tv pro lg 50'' 4k ultra hd ai 50un85c",
-   "preco": 2499.0,
-   "preco_antigo": 3999.0,
-   "desconto": 38,
+   "titulo": "Liquidificador Portátil 2 Em 1 580ml Display Led 4 Funções",
+   "preco": 110.0,
+   "preco_antigo": 259.9,
+   "desconto": 58,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB74962073?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_837435-MLA116824598567_082026-E.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU4932490930?matt_word=valedaycasa&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_711621-MLB119416692338_112026-E--liquidificador-portatil-2-em-1-580ml-display-led-4-funcoes.jpg"
   }
  ]
 }
