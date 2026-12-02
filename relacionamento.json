@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-02",
+ "grupos": {
+  "casa": [
+   {
+    "hora": "20:10",
+    "tipo": "boas_vindas",
+    "texto": "Ôôô gente da casa linda! 🏠✨\nNas últimas 24 horas chegaram *16 pessoas novas* por aqui, sejam bem-vindas, povo! 🤗\nAqui é achado de cozinha, organização e casa bonita gastando pouquinho 😎\nQuem aí também tem a famosa gaveta da bagunça? 😂 Fica de olho que sempre aparece organizador bom!"
+   },
+   {
+    "hora": "21:35",
+    "tipo": "boa_noite",
+    "texto": "Boa noite, povo! 🌙\nHoje passou até saboneteira de Papai Noel por aqui, o Natal tá chegandooo 🎅😂\nCozinha limpa, pé pra cima e celular carregando, porque amanhã tem mais achado 🏠☕\nE ó: amanhã começa a contagem pro *12.12*! 👀"
+   }
+  ],
+  "mamaes": [
+   {
+    "hora": "20:00",
+    "tipo": "boas_vindas",
+    "texto": "Oiiiii mamãeeees! 💜👶\nNas últimas 24 horas chegaram *19 mamães novas* aqui no grupo, sejam muuuuito bem-vindas, lindaaas! 🥰💕\nAqui é assim: eu garimpo os achadinhos de bebê, enxoval e casa o dia todo pra vocês economizarem bastanteeee 🍼✨\n_Dica:_ fixa o grupo e deixa as notificações ligadas pra não perder nada, tá? 💜"
+   },
+   {
+    "hora": "21:30",
+    "tipo": "boa_noite",
+    "texto": "Boa noiteee, suas queridas! 🌙💜\nHoje teve kit berço, fraldinha de pano, naninha de pelúcia... eu tô suuuuper feliz de ver tanta mamãe aproveitando os achadinhos 🥹👶\nAgora vão descansar que amanhã tem maaais! E já começa a contagem pro *12.12* 🎉💕"
+   }
+  ]
+ },
+ "gerado": "19:22"
+}
