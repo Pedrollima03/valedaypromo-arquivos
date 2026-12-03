@@ -1,75 +1,75 @@
 {
- "data": "2026-12-02",
- "data_texto": "02/12 às 07h",
+ "data": "2026-12-03",
+ "data_texto": "03/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-02-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Toalha Banho Infantil Grande Fralda Com Capuz 100% Algodão",
-   "preco": 51.22,
-   "preco_antigo": 71.15,
-   "desconto": 28,
+   "titulo": "Toalhão Banho Grande Infantil Fralda Soft Capuz 100% Algodão",
+   "preco": 52.86,
+   "preco_antigo": 78.9,
+   "desconto": 33,
    "loja_nome": "Mercado Livre",
-   "link": "https://produto.mercadolivre.com.br/MLB-3363160355?matt_word=valedaymamaes&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_940867-MLB117728271996_102026-F.jpg"
+   "link": "https://produto.mercadolivre.com.br/MLB-4307075024?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_640087-MLB118583175092_102026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Monster S310 Alto-falante Portátil Sem Fio Com Bluetooth ,24 Horas de Reprodução, Caixa…",
-   "preco": 158.99,
-   "preco_antigo": 500.0,
-   "desconto": 68,
+   "titulo": "Fogão Atlas Mônaco Plus 4 Bocas Branco com Mesa Inox e Forno 50L",
+   "preco": 573.33,
+   "preco_antigo": 1289.0,
+   "desconto": 56,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB29516450?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_906926-MLA99469429282_112025-AB.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB18125278?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_704619-MLU77306908935_062024-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Batedeira Mondial Prática B-44",
-   "preco": 87.36,
-   "preco_antigo": 154.9,
-   "desconto": 44,
+   "titulo": "Trocador De Fralda Impermeável Dobrável Retrátil Com Bolso Lindas Estampas Safari Marinho",
+   "preco": 23.56,
+   "preco_antigo": 44.9,
+   "desconto": 48,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB16016316?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_877834-MLA99469550350_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB45399010?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_729322-MLA104702889196_012026-E.jpg"
   },
   {
    "n": 4,
-   "titulo": "Liquidificador Portátil 2 Em 1 580ml Display Led 4 Funções",
-   "preco": 110.0,
-   "preco_antigo": 259.9,
-   "desconto": 58,
+   "titulo": "Mini Mixer Elétrico Recarregável USB 3 Velocidades – Espumador de Leite Profissional em…",
+   "preco": 19.99,
+   "preco_antigo": 69.99,
+   "desconto": 71,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU4932490930?matt_word=valedaycasa&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_711621-MLB119416692338_112026-E--liquidificador-portatil-2-em-1-580ml-display-led-4-funcoes.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB80559379?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_958277-MLA119493208264_112026-AB.jpg"
   }
  ]
 }
