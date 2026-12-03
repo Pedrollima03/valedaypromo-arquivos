@@ -66,6 +66,13 @@
    ]
   },
   {
+   "hora": "19:45",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-03/story-grupo-1945.jpg"
+   ]
+  },
+  {
    "hora": "20:30",
    "tipo": "story",
    "urls": [
@@ -77,6 +84,20 @@
    "tipo": "story",
    "urls": [
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-03/story-extra-2100-convite.jpg"
+   ]
+  },
+  {
+   "hora": "21:30",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-03/story-grupo-2130.jpg"
+   ]
+  },
+  {
+   "hora": "22:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-03/story-extra-2200-top5.jpg"
    ]
   }
  ]
