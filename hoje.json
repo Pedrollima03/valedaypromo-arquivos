@@ -1,75 +1,75 @@
 {
- "data": "2026-12-03",
- "data_texto": "03/12 às 07h",
+ "data": "2026-12-04",
+ "data_texto": "04/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-03-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Toalhão Banho Grande Infantil Fralda Soft Capuz 100% Algodão",
-   "preco": 52.86,
-   "preco_antigo": 78.9,
-   "desconto": 33,
+   "titulo": "Toalha Banho Infantil Grande Fralda Com Capuz 100% Algodão",
+   "preco": 51.22,
+   "preco_antigo": 71.15,
+   "desconto": 28,
    "loja_nome": "Mercado Livre",
-   "link": "https://produto.mercadolivre.com.br/MLB-4307075024?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_640087-MLB118583175092_102026-F.jpg"
+   "link": "https://produto.mercadolivre.com.br/MLB-3363160355?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_940867-MLB117728271996_102026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Fogão Atlas Mônaco Plus 4 Bocas Branco com Mesa Inox e Forno 50L",
-   "preco": 573.33,
-   "preco_antigo": 1289.0,
-   "desconto": 56,
+   "titulo": "Smart TV Hisense FHD 43\" Polegadas 43A4NV com HDR10, DTS Virtual X, Compatibilidade Alexa",
+   "preco": 1485.0,
+   "preco_antigo": 2999.0,
+   "desconto": 50,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB18125278?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_704619-MLU77306908935_062024-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB57724059?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_915141-MLA117714821183_092026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Trocador De Fralda Impermeável Dobrável Retrátil Com Bolso Lindas Estampas Safari Marinho",
-   "preco": 23.56,
-   "preco_antigo": 44.9,
-   "desconto": 48,
+   "titulo": "Cafeteira Italiana Elétrica Mallory Essenza 480w 6 Xícaras Preto",
+   "preco": 120.41,
+   "preco_antigo": 399.0,
+   "desconto": 70,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB45399010?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_729322-MLA104702889196_012026-E.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB70633919?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_650206-MLA112538369923_052026-E.jpg"
   },
   {
    "n": 4,
-   "titulo": "Mini Mixer Elétrico Recarregável USB 3 Velocidades – Espumador de Leite Profissional em…",
-   "preco": 19.99,
-   "preco_antigo": 69.99,
-   "desconto": 71,
+   "titulo": "Cafeteira Lenoxx 18 Cafezinhos Jarra De Vidro 600w 220",
+   "preco": 69.9,
+   "preco_antigo": 149.9,
+   "desconto": 53,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB80559379?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_958277-MLA119493208264_112026-AB.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB18025162?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_844408-MLA100056310193_122025-E.jpg"
   }
  ]
 }
