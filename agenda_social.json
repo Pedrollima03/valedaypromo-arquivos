@@ -2,6 +2,20 @@
  "dia": "2026-12-04",
  "itens": [
   {
+   "hora": "12:00",
+   "tipo": "carrossel",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-01.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-02.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-03.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-04.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-05.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-06.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-07.jpg"
+   ],
+   "legenda": "Sua bancada de maquiagem ganha cara de camarim com 5 achadinhos da Shopee 🪄\n\n💄 Maleta de maquiagem com led pra achar cada pincel na hora\n🌸 Secador modelador 3 em 1 que seca e modela o cabelo de uma vez só\n💖 Suporte organizador de parede que libera a bancada inteira\n✨ Espelho com led touch com luz boa no rosto todo, até pra skincare\n🌷 Penteadeira compacta camarim pra montar seu cantinho de beleza\n\nOrganizar maquiagem e skincare fica muito mais leve quando cada coisa tem seu lugar certinho 🧴🪞\n\nTem mais achadinhos de beleza todo dia no grupo Vale Day Promo Ofertas, é só procurar o perfil @valedaypromo 💚\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#achadosdasemana #makeup #skincare #belezafeminina"
+  },
+  {
    "hora": "09:00",
    "tipo": "story",
    "urls": [
@@ -14,20 +28,6 @@
    "urls": [
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/story-1100.jpg"
    ]
-  },
-  {
-   "hora": "12:00",
-   "tipo": "carrossel",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-01.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-02.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-03.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-04.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-05.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-06.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/slide-07.jpg"
-   ],
-   "legenda": "Já reparou como a sua bancada de beleza muda de figura quando tudo ganha o seu lugar perfeito 🪄\n\n💄 Maleta de maquiagem com led para achar tudo rapidinho\n🌸 Secador modelador 3 em 1 para secar e modelar sem esforço\n💖 Suporte organizador de parede para liberar espaço na bancada\n✨ Espelho com led touch para iluminar o rosto inteiro\n🌷 Penteadeira compacta camarim para montar seu cantinho favorito\n\nSabe aquela bagunça que some sozinha depois que você guarda sua maquiagem nos melhores achadinhos da Shopee.\n\nPara garantir os seus, é só entrar no nosso grupo Vale Day Promo Ofertas, que está lá no perfil @valedaypromo.\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#achadosdasemana #makeup #skincare #belezafeminina"
   },
   {
    "hora": "12:15",
@@ -44,13 +44,6 @@
    ]
   },
   {
-   "hora": "17:15",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/story-extra-1715-fralda.jpg"
-   ]
-  },
-  {
    "hora": "18:00",
    "tipo": "story",
    "urls": [
@@ -62,6 +55,13 @@
    "tipo": "story",
    "urls": [
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/story-2030.jpg"
+   ]
+  },
+  {
+   "hora": "17:15",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-04/story-extra-1715-fralda.jpg"
    ]
   }
  ]
