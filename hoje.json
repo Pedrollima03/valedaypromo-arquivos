@@ -1,75 +1,75 @@
 {
- "data": "2026-12-04",
- "data_texto": "04/12 às 07h",
+ "data": "2026-12-05",
+ "data_texto": "05/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-05-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-05-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-05-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-05-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-04-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-05-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Toalha Banho Infantil Grande Fralda Com Capuz 100% Algodão",
-   "preco": 51.22,
-   "preco_antigo": 71.15,
-   "desconto": 28,
+   "titulo": "Mochila Maternidade Impermeável Para Bebê Com Trocador Portátil, Bolsa Térmica Mamadeira…",
+   "preco": 134.99,
+   "preco_antigo": 400.0,
+   "desconto": 66,
    "loja_nome": "Mercado Livre",
-   "link": "https://produto.mercadolivre.com.br/MLB-3363160355?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_940867-MLB117728271996_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB50338635?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_851885-MLA99549901380_122025-AB.jpg"
   },
   {
    "n": 2,
-   "titulo": "Smart TV Hisense FHD 43\" Polegadas 43A4NV com HDR10, DTS Virtual X, Compatibilidade Alexa",
-   "preco": 1485.0,
-   "preco_antigo": 2999.0,
-   "desconto": 50,
+   "titulo": "Purificador de Água Gelada Fria e Natural Eletrônico IBBL E-due Painel Touch Branco",
+   "preco": 514.0,
+   "preco_antigo": 1000.0,
+   "desconto": 49,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB57724059?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_915141-MLA117714821183_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB40833778?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_703164-MLA99986851111_112025-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Cafeteira Italiana Elétrica Mallory Essenza 480w 6 Xícaras Preto",
-   "preco": 120.41,
-   "preco_antigo": 399.0,
-   "desconto": 70,
+   "titulo": "Smart Tv Tcl 65 Polegadas Qled 4k T6c Wifi Bluetooth Google Tv Tela Hva E Hdr10+ 65t6c",
+   "preco": 3734.0,
+   "preco_antigo": 6699.0,
+   "desconto": 44,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB70633919?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_650206-MLA112538369923_052026-E.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB66104173?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_810221-MLA115949427379_082026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Cafeteira Lenoxx 18 Cafezinhos Jarra De Vidro 600w 220",
-   "preco": 69.9,
-   "preco_antigo": 149.9,
-   "desconto": 53,
+   "titulo": "Aspirador De Pó E Água Multiuso Soprador Bico Extratora 10l Amarelo E Preto 220v",
+   "preco": 242.15,
+   "preco_antigo": 429.9,
+   "desconto": 44,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB18025162?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_844408-MLA100056310193_122025-E.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU3806195924?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_803021-MLB107533890524_032026-F.jpg"
   }
  ]
 }
