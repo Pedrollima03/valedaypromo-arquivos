@@ -1,20 +1,20 @@
 {
  "data": "2026-12-05",
- "hora": "09:44",
+ "hora": "18:15",
  "cupons": [
+  {
+   "tipo": "Lojas Oficiais",
+   "valor": "20% de cashback",
+   "detalhe": "Até R$20",
+   "selecionados": false,
+   "oficial": true
+  },
   {
    "tipo": "Moda Oficial",
    "valor": "R$20 OFF",
    "detalhe": "Acima de R$199",
    "selecionados": false,
    "oficial": true
-  },
-  {
-   "tipo": "Moda",
-   "valor": "R$10 OFF",
-   "detalhe": "Acima de R$199 · Vendedores nacionais",
-   "selecionados": false,
-   "oficial": false
   },
   {
    "tipo": "Moda Oficial",
@@ -25,8 +25,8 @@
   }
  ],
  "frases": [
+  "20% de cashback até R$20 (Lojas Oficiais)",
   "R$20 OFF acima de R$199 (Moda Oficial)",
-  "R$10 OFF acima de R$199 · Vendedores nacionais (Moda)",
   "R$25 OFF acima de R$299 (Moda Oficial)"
  ]
 }
