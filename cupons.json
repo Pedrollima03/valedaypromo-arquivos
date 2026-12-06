@@ -1,6 +1,6 @@
 {
  "data": "2026-12-06",
- "hora": "09:44",
+ "hora": "18:15",
  "cupons": [
   {
    "tipo": "Moda Oficial",
@@ -8,6 +8,13 @@
    "detalhe": "Acima de R$199",
    "selecionados": false,
    "oficial": true
+  },
+  {
+   "tipo": "Moda",
+   "valor": "R$10 OFF",
+   "detalhe": "Acima de R$199 · Vendedores nacionais",
+   "selecionados": false,
+   "oficial": false
   },
   {
    "tipo": "Moda Oficial",
@@ -19,6 +26,7 @@
  ],
  "frases": [
   "R$20 OFF acima de R$199 (Moda Oficial)",
+  "R$10 OFF acima de R$199 · Vendedores nacionais (Moda)",
   "R$25 OFF acima de R$299 (Moda Oficial)"
  ]
 }
