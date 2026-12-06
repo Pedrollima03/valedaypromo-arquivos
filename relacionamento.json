@@ -1,38 +1,38 @@
 {
- "data": "2026-12-05",
+ "data": "2026-12-06",
  "grupos": {
   "casa": [
    {
     "hora": "07:10",
     "tipo": "bom_dia",
-    "texto": "Bom diaaa, gente da casa linda! ☕🏠\nOntem chegaram *21 pessoas novas* por aqui, sejam bem-vindas, povo! 🤗\n*Dica do dia:* guarda as tampas dos potes em pé, num porta-revista ou num escorredor de pratos dentro do armário. Acabou a caça à tampa perdida 😂✨"
+    "texto": "Bom domingooo, povo da casa linda! ☕🏠\n*Dica do dia:* domingo é dia de adiantar a semana: pica cebola, alho e cheiro-verde, guarda em pote fechado na geladeira e pronto. Na segunda o almoço sai voandooo 😂🧅✨"
    },
    {
     "hora": "19:15",
     "tipo": "contagem_12_12",
-    "texto": "Gente, falta só *1 semana* pro *12.12* da Shopee! 🎉🏠\nSábado à noite, café na mão e lista do que falta em casa: pote, pano, tempero, panela... vai deixando no carrinho ☕🛒\nNo dia os cupons somem em minutos, eu aviso aqui! 😉"
+    "texto": "Faltam *6 dias* pro *12.12* da Shopee, gente! 🎉🏠\nBora fazer a vistoria: abre o armário, olha a gaveta da bagunça (eu sei que ela existe 😂) e anota o que falta. Vai deixando no carrinho 🛒\nNo dia os cupons somem em minutos, eu aviso aqui! 😉"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo! 🌙\nEssa semana passou porta-tempero giratório, escorredor suspenso e até casinha de Natal por aqui 🎄🧂\nCozinha em ordem, pé pra cima, amanhã tem mais achado 🏠😴"
+    "texto": "Boa noite, povo! 🌙\nOntem passou pipoqueira de micro-ondas, cesto de roupa de rattan e prateleira extensível sem furo por aqui 🍿🧺\nLouça lavada, pé pra cima, amanhã tem mais achado 🏠😴"
    }
   ],
   "mamaes": [
    {
     "hora": "07:15",
     "tipo": "bom_dia",
-    "texto": "Bom diaaaa, mamis lindaaas! ☀️💜👶\nOntem chegaram *30 mamães novas*, sejam muuuito bem-vindas, queridas! 🥰\n*Dica do dia:* faz a listinha do enxoval no bloco de notas do celular e vai marcando o que já tem. Assim no 12.12 você não compra nada repetido, e o dinheirinho rende maaais 💕🙌"
+    "texto": "Oiiii mamãeeees, bom domingooo! ☀️💜👶\n*Dica do dia:* monta um _cantinho de troca_ num cestinho só: fralda, lencinho, trocador e uma mudinha de roupa. Na hora do aperto (e da madrugada 😅) tá tudo à mão, sem correria pela casa 🥰🧺"
    },
    {
     "hora": "19:00",
     "tipo": "contagem_12_12",
-    "texto": "Mamãeeees, falta só *1 semaninha* pro *12.12* da Shopee! 🎉🛍️💜\nSábado é dia de dar aquela olhadinha no carrinho com calma, né? Viu achadinho aqui e amou? Já guarda lá 🛒👶\nE no dia deixa o app aberto, que os cupons somem em minutos, tá? Eu aviso aqui! 😉"
+    "texto": "Mamis, faltam *6 diaaas* pro *12.12* da Shopee! 🎉🛍️💜\nDomingo à noite é perfeito pra conferir o carrinho: fralda do tamanho certo, lencinho, presentinho de Natal... 🎄👶\nE no dia deixa o app aberto, que os cupons somem em minutos! Eu aviso aqui, tá? 😉"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas! 🌙💜\nEssa semana teve kit organizador de maternidade, livrinho sensorial de feltro, naninha... eu fico toda bobaaa 🥹👶\nVão descansar, mamães, amanhã tem mais achadinho! 💕"
+    "texto": "Boa noiteee, minhas lindas! 🌙💜\nOntem passou banheira com suporte, fraldinha de pano bordada, bolsa de mãe com ursinho... ai que amorzinho 🥹👶\nVão descansar, queridas, amanhã tem mais achadinho! 💕"
    }
   ]
  },
