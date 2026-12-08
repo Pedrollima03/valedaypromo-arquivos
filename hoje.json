@@ -1,75 +1,75 @@
 {
- "data": "2026-12-07",
- "data_texto": "07/12 às 07h",
+ "data": "2026-12-08",
+ "data_texto": "08/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-07-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-07-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-07-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-07-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-07-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Controle Gamepad GameSir X5 Lite USB-C Android iPhone 15/16 Mobile Hall Effect Turbo Leve…",
-   "preco": 161.02,
-   "preco_antigo": 249.0,
-   "desconto": 35,
+   "titulo": "Notebook VAIO FE16 AI PC Intel Core 5 320 (Superior ao i5) 8GB RAM 512GB SSD Linux DDR5…",
+   "preco": 3419.0,
+   "preco_antigo": 7899.0,
+   "desconto": 57,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB50567982?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_877627-MLA99998011217_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB80316103?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_945754-MLA119184315516_112026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Xiaomi Poco X7 Pro Dual SIM NFC 5g 512gb Preto 12ram Global",
-   "preco": 2736.0,
-   "preco_antigo": 4998.0,
-   "desconto": 45,
+   "titulo": "Kit 2 Detergente Em Pó Finish 450g Maquina Lava Louça",
+   "preco": 56.88,
+   "preco_antigo": 99.9,
+   "desconto": 43,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB77989104?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_607620-MLA116546192761_082026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB36457186?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_943820-MLA98175933158_112025-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Liquidificador Portátil Branco 600ml Recarregável Com 12 Lâminas",
-   "preco": 87.9,
-   "preco_antigo": 159.0,
+   "titulo": "Kit 2 Gaveta Organizadora Geladeira Encaixe Ajustável Ovos Transparente",
+   "preco": 76.94,
+   "preco_antigo": 139.9,
    "desconto": 45,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB68403327?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_994353-MLA109844019184_042026-E.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB73076596?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_870836-MLA123160272575_122026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Azul claro",
-   "preco": 3499.2,
-   "preco_antigo": 5999.0,
-   "desconto": 42,
+   "titulo": "Micro-ondas De Embutir Mc2ep Com Tira Odor Preto Continental",
+   "preco": 873.05,
+   "preco_antigo": 1139.0,
+   "desconto": 23,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB45513356?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_Q_NP_2X_715921-MLA109035229828_032026-AB.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB37143362?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_689046-MLA99936980663_112025-F.jpg"
   }
  ]
 }
