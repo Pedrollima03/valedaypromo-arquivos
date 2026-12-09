@@ -1,38 +1,38 @@
 {
- "data": "2026-12-08",
+ "data": "2026-12-09",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Bom diaaa, gente da casa linda! ☕🏠\n*Dica do dia:* cola um pedacinho de fita crepe nos potes da geladeira e anota o dia que guardou. Acabou o \"será que isso ainda tá bom?\" 😂\nBora pra mais um dia!"
+    "texto": "Bom diaaa, gente da casa linda! ☕🏠\n*Dica do dia:* hoje é dia de encarar a gaveta da bagunça 😂 Cinco minutinhos: tira tudo, joga fora o que quebrou e devolve só o que usa. Parece pouco, mas muda o humor da cozinha!"
    },
    {
     "hora": "19:15",
     "tipo": "contagem_12_12",
-    "texto": "Faltam *4 dias* pro *12.12* da Shopee, povo! 🎉🏠\nMissão de hoje: olha a cozinha e anota 3 coisas que fazem falta (aquela tampa que sumiu, o pano que já deu o que tinha que dar 😅).\nNo dia, deixa o app aberto cedo: cupom some em minutos!"
+    "texto": "Faltam *3 dias* pro *12.12* da Shopee, povo! 🎉🏠\nMissão de hoje: escolhe UMA coisa que vai fazer diferença na casa (aquele organizador, a panela nova...) e deixa no carrinho 📝\nNo dia, cupom some em minutos: app aberto e dedo ligeiro! 😉"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo! 🌙\nOntem passou caixa organizadora dobrável, saco à vácuo pra edredom e cortina blackout por aqui 🧺🛏️\nCasa em ordem, pé pra cima, amanhã tem mais achado 🏠"
+    "texto": "Boa noite, povo! 🌙\nOntem passou jogo de potes herméticos, sanduicheira, air fryer e prateleira de canto por aqui 🥡🏠\nCozinha limpa, pé pra cima, amanhã tem mais achado 😴"
    }
   ],
   "mamaes": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Bom diaaaa, mamãeeees lindaaaas! ☀️💜👶\n*Dica do dia:* separa as roupinhas por tamanho em saquinhos com etiqueta (RN, P, M...). Na hora de trocar de tamanho, tá tudo no jeitinho, sem ficar revirando gaveta 🥰\nTenham um dia leve, queridas!"
+    "texto": "Bom diaaaa, mamãeeees lindaaaas! ☀️💜👶\n*Dica do dia:* deixa uma _sacolinha de passeio_ pronta pendurada perto da porta: fralda, lencinho e uma mudinha de roupa. Deu vontade de sair, é só pegar e ir 🥰"
    },
    {
     "hora": "19:00",
     "tipo": "contagem_12_12",
-    "texto": "Mamis, faltam *4 diaaas* pro *12.12* da Shopee! 🎉🛍️💜\nTarefinha de hoje: abre o carrinho e tira o que já não precisa mais. Lista enxuta = compra feliz 😍\nE no dia, deixa o app aberto cedinho: os cupons somem em minutos!"
+    "texto": "Mamis, faltam *3 diaaas* pro *12.12* da Shopee! 🎉🛍️💜\nTarefinha de hoje: escolhe 3 itens que você mais quer e deixa separados no carrinho. Lista pequena e certeira = compra feliz 😍\nE no dia, os cupons somem em minutos: deixa o app aberto! 📲"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas! 🌙💜\nOntem passou bolsa porta-fraldas de feltro, banheira dobrável, kit de enxoval... que fofuraaa 🥹👶\nVão descansar, mamães, que amanhã tem mais achadinho 💜"
+    "texto": "Boa noiteee, minhas queridas! 🌙💜\nOntem passou tapete interativo, naninha de ursinho, kit de enxoval de berço safari... ai que fofuraaa 🥹👶\nVão descansar, mamães, que amanhã tem mais achadinho 💜"
    }
   ]
  },
