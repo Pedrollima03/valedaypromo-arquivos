@@ -1,75 +1,75 @@
 {
- "data": "2026-12-08",
- "data_texto": "08/12 às 07h",
+ "data": "2026-12-09",
+ "data_texto": "09/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-09-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-09-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-09-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-09-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-08-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-09-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Notebook VAIO FE16 AI PC Intel Core 5 320 (Superior ao i5) 8GB RAM 512GB SSD Linux DDR5…",
-   "preco": 3419.0,
-   "preco_antigo": 7899.0,
-   "desconto": 57,
+   "titulo": "Mouse Recarregável Bluetooth Wireless Ergonômico Óptico Informática Gamer Led Rgb…",
+   "preco": 20.98,
+   "preco_antigo": 49.99,
+   "desconto": 58,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB80316103?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_945754-MLA119184315516_112026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB72674962?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_698387-MLA112152526650_062026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Kit 2 Detergente Em Pó Finish 450g Maquina Lava Louça",
-   "preco": 56.88,
-   "preco_antigo": 99.9,
-   "desconto": 43,
+   "titulo": "Caixa Caixinha De Som Pc Computador Notebook Gamer Tv Usb P2 Cor Preto - THOP TECH…",
+   "preco": 32.99,
+   "preco_antigo": 49.97,
+   "desconto": 34,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB36457186?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_943820-MLA98175933158_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB37700526?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_720681-MLA99597159280_122025-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Kit 2 Gaveta Organizadora Geladeira Encaixe Ajustável Ovos Transparente",
-   "preco": 76.94,
-   "preco_antigo": 139.9,
-   "desconto": 45,
+   "titulo": "Celular Hotwav A18 Pro Max 256gb 6gb Ram Nfc 120hz Dual Sim Bordô",
+   "preco": 1638.0,
+   "preco_antigo": 2360.0,
+   "desconto": 31,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB73076596?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_870836-MLA123160272575_122026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU6137441076?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_788533-MLB122907855703_122026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Micro-ondas De Embutir Mc2ep Com Tira Odor Preto Continental",
-   "preco": 873.05,
-   "preco_antigo": 1139.0,
-   "desconto": 23,
+   "titulo": "Micro-ondas 20l Prata Porta Espelhada Mastercook Midea",
+   "preco": 496.71,
+   "preco_antigo": 589.0,
+   "desconto": 16,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB37143362?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_689046-MLA99936980663_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB53782017?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_840746-MLA99485815682_112025-F.jpg"
   }
  ]
 }
