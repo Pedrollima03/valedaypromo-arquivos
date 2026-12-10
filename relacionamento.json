@@ -1,38 +1,58 @@
 {
- "data": "2026-12-09",
+ "data": "2026-12-10",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Bom diaaa, gente da casa linda! ☕🏠\n*Dica do dia:* hoje é dia de encarar a gaveta da bagunça 😂 Cinco minutinhos: tira tudo, joga fora o que quebrou e devolve só o que usa. Parece pouco, mas muda o humor da cozinha!"
+    "texto": "Cheguei com o cafezão! ☕😂\nQuem aí já acordou, olhou pra pia e pensou \"depois eu vejo\"? Levanta a mão! 🙋‍♀️\nBora que hoje a casa colabora, povo 🏠"
    },
    {
-    "hora": "19:15",
-    "tipo": "contagem_12_12",
-    "texto": "Faltam *3 dias* pro *12.12* da Shopee, povo! 🎉🏠\nMissão de hoje: escolhe UMA coisa que vai fazer diferença na casa (aquele organizador, a panela nova...) e deixa no carrinho 📝\nNo dia, cupom some em minutos: app aberto e dedo ligeiro! 😉"
+    "hora": "11:00",
+    "tipo": "curiosidade",
+    "texto": "Você sabia que dá pra guardar a tampa presa na própria vasilha? 🥡\nAcaba a caça às tampas que somem do armário 😂\nSimples, de graça e salva a sua paciência 🏠✨"
+   },
+   {
+    "hora": "15:30",
+    "tipo": "boa_tarde",
+    "texto": "Boa tarde, povo da casa! 🌤️\nFaltam *2 dias* pro *12.12* da Shopee! 🎉\nSepara na cabeça 3 coisas que a casa pede e deixa o app aberto no dia: cupom some em minutos 🏃‍♀️🛒"
+   },
+   {
+    "hora": "18:00",
+    "tipo": "isso_ou_aquilo",
+    "texto": "Isso ou aquilo? 🏠😄\n🍳 panela nova pra cozinha\n🧺 organizador pra acabar com a bagunça\nEu ficaria dividida, e você? Já pensa aí, que o 12.12 tá chegando 👀"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo! 🌙\nOntem passou jogo de potes herméticos, sanduicheira, air fryer e prateleira de canto por aqui 🥡🏠\nCozinha limpa, pé pra cima, amanhã tem mais achado 😴"
+    "texto": "Boa noite, povo! 🌙\nQuase 100 de nós por aqui e eu tô amando essa casa cheia 🥰 Obrigada por estarem junto!\nPé pra cima, cozinha em paz, amanhã tem mais achado 🏠✨"
    }
   ],
   "mamaes": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Bom diaaaa, mamãeeees lindaaaas! ☀️💜👶\n*Dica do dia:* deixa uma _sacolinha de passeio_ pronta pendurada perto da porta: fralda, lencinho e uma mudinha de roupa. Deu vontade de sair, é só pegar e ir 🥰"
+    "texto": "Oiiiii mamis lindaaas, bom diaaa! ☀️💜\nMe conta: quem aí já está com o café na mão e o pequeno pedindo colo ao mesmo tempo? 😂👶\nRespira, querida, e toma o seu cafezinho quentinho antes que esfrie. Você merece esse minutinho 💜"
    },
    {
-    "hora": "19:00",
-    "tipo": "contagem_12_12",
-    "texto": "Mamis, faltam *3 diaaas* pro *12.12* da Shopee! 🎉🛍️💜\nTarefinha de hoje: escolhe 3 itens que você mais quer e deixa separados no carrinho. Lista pequena e certeira = compra feliz 😍\nE no dia, os cupons somem em minutos: deixa o app aberto! 📲"
+    "hora": "10:30",
+    "tipo": "bastidores",
+    "texto": "Mamãeees, segredinho de amiga 🤫💜\nEu fico garimpando ofertas o dia inteiro e só deixo chegar aqui o que vale a olhada 🔍\nO que não presta nem passa da porta! Pode confiar na sua garimpeira 😘"
+   },
+   {
+    "hora": "13:00",
+    "tipo": "isso_ou_aquilo",
+    "texto": "Isso ou aquilo, mamis? 😍\n🧷 pacotão de fralda pra estocar\n👗 conjuntinho de roupa fofo\nPensa rápido: qual você olha primeiro quando abre o grupo? 😂💜"
+   },
+   {
+    "hora": "15:40",
+    "tipo": "boa_tarde",
+    "texto": "Boa tardeeee, queridas! 🌸💜\nFaltam só *2 diaaas* pro *12.12* da Shopee! 🎉\nJá deixa a listinha pronta e o app atualizado. Os cupons somem em minutos, então no dia fica de olho 👀🛍️"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas! 🌙💜\nOntem passou tapete interativo, naninha de ursinho, kit de enxoval de berço safari... ai que fofuraaa 🥹👶\nVão descansar, mamães, que amanhã tem mais achadinho 💜"
+    "texto": "Boa noiteee, suas queridas! 🌙💜\nChegamos a *132 mamães* aqui no grupo e eu tô emocionadaaa 🥹 Obrigada por estarem comigo!\nVão descansar, que amanhã tem mais achadinho 👶✨"
    }
   ]
  },
