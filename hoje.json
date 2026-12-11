@@ -1,75 +1,75 @@
 {
- "data": "2026-12-10",
- "data_texto": "10/12 às 07h",
+ "data": "2026-12-11",
+ "data_texto": "11/12 às 07h",
  "aviso": "🧡 SHOPEE 12.12: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-10-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-10-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-10-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-10-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-10-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Smartphone Motorola Moto g47 5G 256GB, 4GB RAM, câmera 50 MP Sony LYTIA 600, Tela 6.7…",
-   "preco": 1499.0,
-   "preco_antigo": 3099.0,
-   "desconto": 52,
+   "titulo": "Mouse Recarregável Bluetooth Wireless Ergonômico Óptico Informática Gamer Led Rgb…",
+   "preco": 18.88,
+   "preco_antigo": 49.99,
+   "desconto": 62,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB68697596?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_791493-MLA110044874692_042026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB72674962?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_698387-MLA112152526650_062026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Caixa de Som Basike Bluetooth Portátil 200W com Subwoofer e IPX6 Azul-Marinho",
-   "preco": 621.26,
-   "preco_antigo": 1128.0,
-   "desconto": 45,
+   "titulo": "Conjunto de Panelas Tuut Neoglide Indução Com Grill e 15 Peças Antiaderente Cerâmico Azul",
+   "preco": 382.75,
+   "preco_antigo": 849.99,
+   "desconto": 55,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB73076144?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_924378-MLA111904555764_062026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB78879841?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_863333-MLA117141515467_092026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Liquidificador Easy Power Mondial 550W - L-550-R",
-   "preco": 78.17,
-   "preco_antigo": 132.9,
-   "desconto": 41,
+   "titulo": "Soundbar Evofix Estéreo 6W para PC e Notebook com USB e P2",
+   "preco": 57.8,
+   "preco_antigo": 106.99,
+   "desconto": 46,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB18997753?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_925848-MLA99910287097_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB80854868?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833278-MLA118416195506_102026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Batedeira Britânia Pérola 550 Turbo Tigela para 4,3L 500W",
-   "preco": 109.9,
-   "preco_antigo": 141.85,
-   "desconto": 23,
+   "titulo": "Batedeira Planetária, Mondial, 700W - BP-03-B",
+   "preco": 309.7,
+   "preco_antigo": 489.9,
+   "desconto": 37,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB26898419?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_981848-MLU75358498713_032024-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB18623992?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_876522-MLA99990720373_112025-F.jpg"
   }
  ]
 }
