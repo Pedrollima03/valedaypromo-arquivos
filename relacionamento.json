@@ -1,58 +1,58 @@
 {
- "data": "2026-12-10",
+ "data": "2026-12-11",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Cheguei com o cafezão! ☕😂\nQuem aí já acordou, olhou pra pia e pensou \"depois eu vejo\"? Levanta a mão! 🙋‍♀️\nBora que hoje a casa colabora, povo 🏠"
+    "texto": "Gente da casa, hoje eu acordei igual criança de véspera de festa 😂🎉\nAmanhã é *12.12*! Hoje a gente só esquenta, tá?\nCafé na mão e bora, que a semana tá quase no fim ☕🏠"
    },
    {
-    "hora": "11:00",
-    "tipo": "curiosidade",
-    "texto": "Você sabia que dá pra guardar a tampa presa na própria vasilha? 🥡\nAcaba a caça às tampas que somem do armário 😂\nSimples, de graça e salva a sua paciência 🏠✨"
+    "hora": "11:30",
+    "tipo": "o_que_bombou",
+    "texto": "Fui dar uma olhada no que passou por aqui ontem 🏠👀\nPote hermético, jogo de xícaras, kit de pano de prato, espelho com LED... achado de dona de casa raiz mesmo 😂\nMuita gente da casa tá aproveitando, bora aproveitar também! 🛍️"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tarde, povo da casa! 🌤️\nFaltam *2 dias* pro *12.12* da Shopee! 🎉\nSepara na cabeça 3 coisas que a casa pede e deixa o app aberto no dia: cupom some em minutos 🏃‍♀️🛒"
+    "texto": "Boa tarde, povo! 🌤️\nVerifica aí se o app da Shopee e o do Mercado Livre tão atualizados 📲\nAmanhã cupom some em minutos, e não dá pra ficar baixando app na hora, né? 😅"
    },
    {
-    "hora": "18:00",
-    "tipo": "isso_ou_aquilo",
-    "texto": "Isso ou aquilo? 🏠😄\n🍳 panela nova pra cozinha\n🧺 organizador pra acabar com a bagunça\nEu ficaria dividida, e você? Já pensa aí, que o 12.12 tá chegando 👀"
+    "hora": "19:15",
+    "tipo": "esquenta_12_12",
+    "texto": "Falta UM dia pro *12.12*, povo! 🎉🏠\nMissão da noite: abre o carrinho e deixa só o que a casa realmente pede (tampa que sumiu, organizador, panela...)\nLista enxuta, bolso feliz 😉 E liga as notificações do grupo! 🔔"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo! 🌙\nQuase 100 de nós por aqui e eu tô amando essa casa cheia 🥰 Obrigada por estarem junto!\nPé pra cima, cozinha em paz, amanhã tem mais achado 🏠✨"
+    "texto": "Boa noite, povo da casa! 🌙\nCozinha em paz, pé pra cima, que amanhã o dia é de ofertas 🎊\nEu tô aqui cedinho com vocês. Obrigada por estarem junto! 🏠🥰"
    }
   ],
   "mamaes": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Oiiiii mamis lindaaas, bom diaaa! ☀️💜\nMe conta: quem aí já está com o café na mão e o pequeno pedindo colo ao mesmo tempo? 😂👶\nRespira, querida, e toma o seu cafezinho quentinho antes que esfrie. Você merece esse minutinho 💜"
+    "texto": "Mamiiis, adivinha quem acordou com o coração acelerado? 🥹💜\nAMANHÃ É 12.12, gente! Hoje é dia de esquentar os motores 🚀\nToma seu café com calma, querida, que a gente se prepara juntas 👶☕"
    },
    {
-    "hora": "10:30",
-    "tipo": "bastidores",
-    "texto": "Mamãeees, segredinho de amiga 🤫💜\nEu fico garimpando ofertas o dia inteiro e só deixo chegar aqui o que vale a olhada 🔍\nO que não presta nem passa da porta! Pode confiar na sua garimpeira 😘"
+    "hora": "11:30",
+    "tipo": "o_que_bombou",
+    "texto": "Queridas, fui espiar o que passou por aqui ontem 👀💜\nFralda, lenço umedecido, toalhinha de boca, ninho de berço... ai, o povo das mamães sabe escolher 😍\nMuitas mamães estão aproveitando esses achadinhos, bora aproveitar também! 🛍️"
    },
    {
-    "hora": "13:00",
-    "tipo": "isso_ou_aquilo",
-    "texto": "Isso ou aquilo, mamis? 😍\n🧷 pacotão de fralda pra estocar\n👗 conjuntinho de roupa fofo\nPensa rápido: qual você olha primeiro quando abre o grupo? 😂💜"
-   },
-   {
-    "hora": "15:40",
+    "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeeee, queridas! 🌸💜\nFaltam só *2 diaaas* pro *12.12* da Shopee! 🎉\nJá deixa a listinha pronta e o app atualizado. Os cupons somem em minutos, então no dia fica de olho 👀🛍️"
+    "texto": "Boa tardeee, mamis! 🌸\nMissão da tarde: abre o app da Shopee e do Mercado Livre e vê se tá tudo atualizado 📲\nAmanhã os cupons somem em minutos, então deixa tudo prontinho pra não perder tempo 💜"
+   },
+   {
+    "hora": "19:00",
+    "tipo": "esquenta_12_12",
+    "texto": "Mamãeeees, falta UM diaaa! 🎉💜\nTarefinha de hoje: separa no carrinho o que você mais quer pro bebê e pra casa. Lista pequena, compra feliz 😍\nE ativa as notificações do grupo pra não perder nada amanhã! 🔔"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, suas queridas! 🌙💜\nChegamos a *132 mamães* aqui no grupo e eu tô emocionadaaa 🥹 Obrigada por estarem comigo!\nVão descansar, que amanhã tem mais achadinho 👶✨"
+    "texto": "Boa noiteee, minhas lindas! 🌙💜\nHoje a gente se arruma, amanhã é dia de festa de ofertas 🎊\nVão descansar, mamis, que amanhã eu tô aqui cedinho com vocês 🥰👶"
    }
   ]
  },
