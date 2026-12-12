@@ -1,6 +1,6 @@
 {
- "data": "2026-12-11",
- "hora": "18:16",
+ "data": "2026-12-12",
+ "hora": "09:16",
  "cupons": [
   {
    "tipo": "Moda Oficial",
@@ -15,10 +15,34 @@
    "detalhe": "Acima de R$299 · Vendedores nacionais",
    "selecionados": false,
    "oficial": false
+  },
+  {
+   "tipo": "Casa e Decoração",
+   "valor": "R$40 OFF",
+   "detalhe": "Acima de R$499",
+   "selecionados": false,
+   "oficial": false
+  },
+  {
+   "tipo": "Construção e Ferramentas",
+   "valor": "R$50 OFF",
+   "detalhe": "Acima de R$499",
+   "selecionados": false,
+   "oficial": false
+  },
+  {
+   "tipo": "Móveis",
+   "valor": "R$140 OFF",
+   "detalhe": "Acima de R$1,5mil",
+   "selecionados": false,
+   "oficial": false
   }
  ],
  "frases": [
   "R$20 OFF acima de R$199 (Moda Oficial)",
-  "R$25 OFF acima de R$299 · Vendedores nacionais (Moda)"
+  "R$25 OFF acima de R$299 · Vendedores nacionais (Moda)",
+  "R$40 OFF acima de R$499 (Casa e Decoração)",
+  "R$50 OFF acima de R$499 (Construção e Ferramentas)",
+  "R$140 OFF acima de R$1,5mil (Móveis)"
  ]
 }
