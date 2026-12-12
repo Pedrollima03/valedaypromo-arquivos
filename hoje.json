@@ -1,75 +1,75 @@
 {
- "data": "2026-12-11",
- "data_texto": "11/12 às 07h",
+ "data": "2026-12-12",
+ "data_texto": "12/12 às 07h",
  "aviso": "🧡 SHOPEE 12.12: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-11-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Mouse Recarregável Bluetooth Wireless Ergonômico Óptico Informática Gamer Led Rgb…",
-   "preco": 18.88,
-   "preco_antigo": 49.99,
-   "desconto": 62,
+   "titulo": "Cooler Para Celular RGB Gamer Magnético Placa Peltier Resfriador Com Clipe",
+   "preco": 45.99,
+   "preco_antigo": 84.99,
+   "desconto": 46,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB72674962?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_698387-MLA112152526650_062026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB77449777?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_613403-MLA114874444380_082026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Conjunto de Panelas Tuut Neoglide Indução Com Grill e 15 Peças Antiaderente Cerâmico Azul",
-   "preco": 382.75,
-   "preco_antigo": 849.99,
-   "desconto": 55,
+   "titulo": "Liquidificador Daily Jarra San Philips Walita Preto 800W",
+   "preco": 109.0,
+   "preco_antigo": 169.9,
+   "desconto": 36,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB78879841?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_863333-MLA117141515467_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB79262816?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_623512-MLA119364822259_102026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Soundbar Evofix Estéreo 6W para PC e Notebook com USB e P2",
-   "preco": 57.8,
-   "preco_antigo": 106.99,
-   "desconto": 46,
+   "titulo": "Purificador de Água Consul Cinza CPB34AFVNA",
+   "preco": 494.91,
+   "preco_antigo": 659.99,
+   "desconto": 25,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB80854868?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_833278-MLA118416195506_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB21723093?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_921211-MLA115969256371_082026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Batedeira Planetária, Mondial, 700W - BP-03-B",
-   "preco": 309.7,
-   "preco_antigo": 489.9,
-   "desconto": 37,
+   "titulo": "Kit Smartphone Motorola Edge 70 Pro 5g 256gb Azul Escuro + Fone Moto Buds 2 Preto",
+   "preco": 2892.0,
+   "preco_antigo": 4048.0,
+   "desconto": 29,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB18623992?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_876522-MLA99990720373_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5692059499?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_755448-MLB120370283365_102026-F.jpg"
   }
  ]
 }
