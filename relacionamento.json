@@ -1,58 +1,78 @@
 {
- "data": "2026-12-11",
+ "data": "2026-12-12",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Gente da casa, hoje eu acordei igual criança de véspera de festa 😂🎉\nAmanhã é *12.12*! Hoje a gente só esquenta, tá?\nCafé na mão e bora, que a semana tá quase no fim ☕🏠"
+    "texto": "Bom diaaa, povo da casa! ☕🎉\nHoje é *12.12*, o dia que a gente esperou!\nCafé passado, app da Shopee e do Mercado Livre abertos e bora de achado o dia inteiro 🏠🛍️"
    },
    {
-    "hora": "11:30",
-    "tipo": "o_que_bombou",
-    "texto": "Fui dar uma olhada no que passou por aqui ontem 🏠👀\nPote hermético, jogo de xícaras, kit de pano de prato, espelho com LED... achado de dona de casa raiz mesmo 😂\nMuita gente da casa tá aproveitando, bora aproveitar também! 🛍️"
+    "hora": "10:15",
+    "tipo": "evento",
+    "texto": "Gente, já passou o olho aqui no grupo hoje? 👀🏠\nTá rolando muita oferta boa de cozinha, organização e casa bonita gastando pouco 😍\nVai olhando, mas não deixa passar, que a promoção de hoje vai durar pouco ⏳"
+   },
+   {
+    "hora": "12:30",
+    "tipo": "evento",
+    "texto": "Panela no fogo e o celular na mão? 😂🍳\nAproveita o almoço pra dar uma volta nas ofertas do 12.12 aqui no grupo 🛒\nQuem tá de olho naquele organizador ou na panela nova, hoje é dia! 🏠"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tarde, povo! 🌤️\nVerifica aí se o app da Shopee e o do Mercado Livre tão atualizados 📲\nAmanhã cupom some em minutos, e não dá pra ficar baixando app na hora, né? 😅"
+    "texto": "Boa tarde, povo! 🌤️🏠\nLembrete de amiga: passa nas lojas e pega os *cupons do dia* 🎟️\nCupom some em minutos, então deixa o app aberto e o carrinho pronto 🚀"
    },
    {
-    "hora": "19:15",
-    "tipo": "esquenta_12_12",
-    "texto": "Falta UM dia pro *12.12*, povo! 🎉🏠\nMissão da noite: abre o carrinho e deixa só o que a casa realmente pede (tampa que sumiu, organizador, panela...)\nLista enxuta, bolso feliz 😉 E liga as notificações do grupo! 🔔"
+    "hora": "18:45",
+    "tipo": "evento",
+    "texto": "Bora, povo da casa! 🔥🏠\nO fim de tarde é a hora que mais gente aproveita as ofertas do dia 🛍️\nChega aqui, pega o que tá no seu carrinho e corre, que vai durar pouco! 😍"
+   },
+   {
+    "hora": "20:15",
+    "tipo": "evento",
+    "texto": "Vamo bater o recorde do 12.12, gente da casa? 🏆😄\nDá aquela última conferida: cozinha, organização, decoração de Natal 🎄\nNão deixa passar, a promoção acaba hoje à meia-noite! ⏰"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo da casa! 🌙\nCozinha em paz, pé pra cima, que amanhã o dia é de ofertas 🎊\nEu tô aqui cedinho com vocês. Obrigada por estarem junto! 🏠🥰"
+    "texto": "Boa noite, povo! 🌙🏠\nÚLTIMAS HORAS do 12.12, acaba à meia-noite ⏰\nFecha o carrinho com carinho e depois pé pra cima, que amanhã tem mais achado 🥰"
    }
   ],
   "mamaes": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Mamiiis, adivinha quem acordou com o coração acelerado? 🥹💜\nAMANHÃ É 12.12, gente! Hoje é dia de esquentar os motores 🚀\nToma seu café com calma, querida, que a gente se prepara juntas 👶☕"
+    "texto": "CHEGOU O DIAAAA, mamães lindaaas! 🎉💜👶\nÉ *12.12*, o dia que a gente esperou a semana inteira!\nCafé na mão, app da Shopee e do Mercado Livre abertos, e bora garimpar comigo o dia todo 🛍️😍"
    },
    {
-    "hora": "11:30",
-    "tipo": "o_que_bombou",
-    "texto": "Queridas, fui espiar o que passou por aqui ontem 👀💜\nFralda, lenço umedecido, toalhinha de boca, ninho de berço... ai, o povo das mamães sabe escolher 😍\nMuitas mamães estão aproveitando esses achadinhos, bora aproveitar também! 🛍️"
+    "hora": "10:00",
+    "tipo": "evento",
+    "texto": "Mamiiis, já deu uma espiada aqui no grupo hoje? 👀💜\nTá rolando muita oferta boa de fralda, roupinha e coisa fofa pro bebê 🍼\nVai olhando com calma, mas não deixa passar, que a promoção do dia vai durar pouco ⏳"
+   },
+   {
+    "hora": "12:15",
+    "tipo": "evento",
+    "texto": "Hora do almoço, queridas! 🍽️💜\nEnquanto o pequeno cochila ou o arroz cozinha, dá uma passadinha nas ofertas do 12.12 🛒\nMuitas mamães estão aproveitando hoje, bora aproveitar também! 😍"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, mamis! 🌸\nMissão da tarde: abre o app da Shopee e do Mercado Livre e vê se tá tudo atualizado 📲\nAmanhã os cupons somem em minutos, então deixa tudo prontinho pra não perder tempo 💜"
+    "texto": "Boa tardeee, minhas mamis! 🌸💜\nLembrete fofo: passa nas lojas e pega os *cupons do dia* 🎟️\nCupom some em minutos, então deixa o app aberto e a listinha do carrinho pronta! 🚀"
    },
    {
-    "hora": "19:00",
-    "tipo": "esquenta_12_12",
-    "texto": "Mamãeeees, falta UM diaaa! 🎉💜\nTarefinha de hoje: separa no carrinho o que você mais quer pro bebê e pra casa. Lista pequena, compra feliz 😍\nE ativa as notificações do grupo pra não perder nada amanhã! 🔔"
+    "hora": "18:30",
+    "tipo": "evento",
+    "texto": "Mamãeeees, é AGORA que o bicho pega! 🔥💜\nO fim de tarde é a hora que mais gente aproveita as ofertas 🛍️\nChega aqui no grupo, escolhe o que tá no seu carrinho e corre pra garantir o seu, vai durar pouco! 😍👶"
    },
    {
-    "hora": "21:00",
+    "hora": "20:00",
+    "tipo": "evento",
+    "texto": "Queridas, bora bater o recorde do 12.12 juntas? 🏆💜\nDá uma última conferida no carrinho: fralda, roupinha, aquele presente de Natal 🎁\nNão deixa passar, que a promoção acaba hoje à meia-noite! ⏰"
+   },
+   {
+    "hora": "21:15",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas lindas! 🌙💜\nHoje a gente se arruma, amanhã é dia de festa de ofertas 🎊\nVão descansar, mamis, que amanhã eu tô aqui cedinho com vocês 🥰👶"
+    "texto": "Boa noiteee, minhas queridas! 🌙💜\nÚLTIMAS HORAS do 12.12, a promoção acaba à meia-noite ⏰\nAproveita o que ainda falta no carrinho, depois pé pra cima, que amanhã tem mais achadinho 🥰👶"
    }
   ]
  },
