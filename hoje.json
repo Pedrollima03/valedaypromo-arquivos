@@ -1,75 +1,75 @@
 {
- "data": "2026-12-12",
- "data_texto": "12/12 às 07h",
- "aviso": "🧡 SHOPEE 12.12: <b>ofertas novas</b> o dia todo nos grupos",
+ "data": "2026-12-13",
+ "data_texto": "13/12 às 07h",
+ "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-12-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Cooler Para Celular RGB Gamer Magnético Placa Peltier Resfriador Com Clipe",
-   "preco": 45.99,
-   "preco_antigo": 84.99,
-   "desconto": 46,
+   "titulo": "Fogão Elétrico Cooktop Portátil 1 Uma Boca Ecológico 1000w Serve para TODAS as Panelas…",
+   "preco": 55.9,
+   "preco_antigo": 129.9,
+   "desconto": 57,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB77449777?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_613403-MLA114874444380_082026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB78930108?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_710232-MLA115753822462_092026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Liquidificador Daily Jarra San Philips Walita Preto 800W",
-   "preco": 109.0,
-   "preco_antigo": 169.9,
-   "desconto": 36,
+   "titulo": "Micro-ondas Consul 23 Litros Função Marmita - CMS23A",
+   "preco": 459.0,
+   "preco_antigo": 529.0,
+   "desconto": 13,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB79262816?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_623512-MLA119364822259_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB69355183?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_812872-MLA110472856286_052026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Purificador de Água Consul Cinza CPB34AFVNA",
-   "preco": 494.91,
-   "preco_antigo": 659.99,
-   "desconto": 25,
+   "titulo": "Tênis Olympikus Academia Corrida Caminhada Macio Treino Preto 42 Br",
+   "preco": 89.88,
+   "preco_antigo": 332.9,
+   "desconto": 73,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB21723093?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_921211-MLA115969256371_082026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5715507729?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_681186-MLB120552795659_102026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Kit Smartphone Motorola Edge 70 Pro 5g 256gb Azul Escuro + Fone Moto Buds 2 Preto",
-   "preco": 2892.0,
-   "preco_antigo": 4048.0,
-   "desconto": 29,
+   "titulo": "Bolsa de ombro para mulheres, versátil e durável, ideal viagens diárias, compras ou…",
+   "preco": 38.99,
+   "preco_antigo": 178.0,
+   "desconto": 78,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU5692059499?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_755448-MLB120370283365_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB80244241?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_650487-MLA118781705917_102026-F.jpg"
   }
  ]
 }
