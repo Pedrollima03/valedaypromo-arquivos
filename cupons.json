@@ -1,14 +1,7 @@
 {
  "data": "2026-12-13",
- "hora": "18:15",
+ "hora": "18:21",
  "cupons": [
-  {
-   "tipo": "Todas as Lojas",
-   "valor": "50% de cashback",
-   "detalhe": "Até R$10",
-   "selecionados": false,
-   "oficial": false
-  },
   {
    "tipo": "Todas as Lojas",
    "valor": "R$15 OFF",
@@ -25,7 +18,6 @@
   }
  ],
  "frases": [
-  "50% de cashback até R$10 (Todas as Lojas)",
   "R$15 OFF acima de R$149 (Todas as Lojas)",
   "R$20 OFF acima de R$199 (Moda Oficial)"
  ]
