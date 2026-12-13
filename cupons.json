@@ -1,7 +1,14 @@
 {
- "data": "2026-12-12",
- "hora": "18:16",
+ "data": "2026-12-13",
+ "hora": "09:15",
  "cupons": [
+  {
+   "tipo": "Todas as Lojas",
+   "valor": "50% de cashback",
+   "detalhe": "Até R$10",
+   "selecionados": false,
+   "oficial": false
+  },
   {
    "tipo": "Moda Oficial",
    "valor": "R$20 OFF",
@@ -10,15 +17,16 @@
    "oficial": true
   },
   {
-   "tipo": "Construção e Ferramentas",
-   "valor": "R$50 OFF",
-   "detalhe": "Acima de R$499",
+   "tipo": "Moda",
+   "valor": "R$25 OFF",
+   "detalhe": "Acima de R$299 · Vendedores nacionais",
    "selecionados": false,
    "oficial": false
   }
  ],
  "frases": [
+  "50% de cashback até R$10 (Todas as Lojas)",
   "R$20 OFF acima de R$199 (Moda Oficial)",
-  "R$50 OFF acima de R$499 (Construção e Ferramentas)"
+  "R$25 OFF acima de R$299 · Vendedores nacionais (Moda)"
  ]
 }
