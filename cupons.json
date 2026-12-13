@@ -1,24 +1,32 @@
 {
  "data": "2026-12-13",
- "hora": "09:16",
+ "hora": "18:15",
  "cupons": [
+  {
+   "tipo": "Todas as Lojas",
+   "valor": "50% de cashback",
+   "detalhe": "Até R$10",
+   "selecionados": false,
+   "oficial": false
+  },
+  {
+   "tipo": "Todas as Lojas",
+   "valor": "R$15 OFF",
+   "detalhe": "Acima de R$149",
+   "selecionados": false,
+   "oficial": false
+  },
   {
    "tipo": "Moda Oficial",
    "valor": "R$20 OFF",
    "detalhe": "Acima de R$199",
    "selecionados": false,
    "oficial": true
-  },
-  {
-   "tipo": "Moda",
-   "valor": "R$25 OFF",
-   "detalhe": "Acima de R$299 · Vendedores nacionais",
-   "selecionados": false,
-   "oficial": false
   }
  ],
  "frases": [
-  "R$20 OFF acima de R$199 (Moda Oficial)",
-  "R$25 OFF acima de R$299 · Vendedores nacionais (Moda)"
+  "50% de cashback até R$10 (Todas as Lojas)",
+  "R$15 OFF acima de R$149 (Todas as Lojas)",
+  "R$20 OFF acima de R$199 (Moda Oficial)"
  ]
 }
