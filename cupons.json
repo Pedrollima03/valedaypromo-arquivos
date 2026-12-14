@@ -1,24 +1,24 @@
 {
- "data": "2026-12-13",
- "hora": "18:21",
+ "data": "2026-12-14",
+ "hora": "09:15",
  "cupons": [
-  {
-   "tipo": "Todas as Lojas",
-   "valor": "R$15 OFF",
-   "detalhe": "Acima de R$149",
-   "selecionados": false,
-   "oficial": false
-  },
   {
    "tipo": "Moda Oficial",
    "valor": "R$20 OFF",
    "detalhe": "Acima de R$199",
    "selecionados": false,
    "oficial": true
+  },
+  {
+   "tipo": "Tecnologia",
+   "valor": "R$50 OFF",
+   "detalhe": "Acima de R$450",
+   "selecionados": false,
+   "oficial": false
   }
  ],
  "frases": [
-  "R$15 OFF acima de R$149 (Todas as Lojas)",
-  "R$20 OFF acima de R$199 (Moda Oficial)"
+  "R$20 OFF acima de R$199 (Moda Oficial)",
+  "R$50 OFF acima de R$450 (Tecnologia)"
  ]
 }
