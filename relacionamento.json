@@ -1,58 +1,58 @@
 {
- "data": "2026-12-13",
+ "data": "2026-12-14",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Domingaaao, gente da casa linda! ☕😄\nHoje o meu plano é nenhum: pijama, café e olhar achado sem pressa 😂\nE vocês, vão arrumar a casa ou fingir que não veem a bagunça? 🏠"
+    "texto": "Segundou, gente da casa! 😂☕\nQuem aí já acordou olhando a pilha de louça e pensando em voltar pra cama? 🙋‍♀️\nBora com calma, uma coisinha de cada vez, e eu garimpo os achados pra vocês 🏠"
    },
    {
-    "hora": "11:00",
-    "tipo": "agradecimento",
-    "texto": "Povo, deixa eu falar uma coisa séria (por 5 segundos) 🥰\nObrigada por terem vindo comigo no 12.12! Banqueta, prateleira de tempero, pote hermético... vocês têm bom gosto, viu? 😂🏠\nChama aquele vizinho que ama achado também!"
+    "hora": "12:00",
+    "tipo": "bastidores",
+    "texto": "Hora do almoço, povo! 🍽️\nBastidor da casa: eu olho muita oferta e deixo passar o que não parece boa, só mando o que eu mesma compraria 😄\nE vocês, o que tão olhando pra casa essa semana? 👀🏠"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Desafio de domingo à tarde! 💪🏠\nPega uma gaveta só, a mais bagunçada, e arruma em 10 minutinhos. Só ela!\nDepois me conta se deu certo 😂 Meta pequena, vitória garantida 🎉"
+    "texto": "Boa tarde, povo! ☀️🏠\nVocê sabia que guardar tampa e pote juntos, já encaixados, acaba com aquela caça à tampa que sumiu? 😂\nTesta hoje e me conta se funcionou!"
    },
    {
-    "hora": "19:15",
+    "hora": "19:00",
     "tipo": "natal",
-    "texto": "Olha o Natal chegando, povo! 🎄🏠\nFaltam *11 dias*! Já olhou se a casa precisa de enfeite, prato ou aquela toalha de mesa bonita? 😍\nAnota agora que depois tem tanta coisa que a gente esquece 📝"
+    "texto": "Faltam *10 dias* pro Natal, povo! 🎄🏠\nIsso ou aquilo: você é do time que decora a casa bem caprichada ou do time \"uma luzinha e tá bom\"? 😂✨\nConta aí pra gente!"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Fim de domingo, povo da casa! 🌙🏠\nPia em paz, roupa no varal e a semana pedindo passagem 😂\nPé pra cima que segunda tem mais achado pra vocês 🥰"
+    "texto": "Boa noite, povo da casa! 🌙🏠\nSegunda-feira vencida, cozinha em ordem (ou quase 😂), pé pra cima!\nAmanhã tem mais achado, viu? Obrigada por estarem aqui 🥰"
    }
   ],
   "mamaes": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Domingoooou, mamis! ☀️💜\nPassou o 12.12 e eu tô aqui toda orgulhosa de vocês, que pique! 🥹\nHoje o ritmo é de domingão: café quentinho, colinho e ofertas olhadas com calma 👶☕"
+    "texto": "Segundou, mamis! 😅☕💜\nSe a semana começou pesada aí, respira e toma o primeiro gole de café quentinho, que você merece 🥹\nEu já tô de olho nos achadinhos de hoje pra vocês 👀🍼"
    },
    {
-    "hora": "11:00",
-    "tipo": "agradecimento",
-    "texto": "Queridas, um recadinho de coração 💜\nObrigada por terem passado o 12.12 comigo aqui no grupo, de verdade! Cada mamãe que entra e fica faz esse cantinho valer a pena 🥰\nSe gostou, chama aquela amiga mãe também 🍼"
+    "hora": "11:30",
+    "tipo": "bastidores",
+    "texto": "Queridas, quer saber um segredinho dos bastidores? 🤫💜\nEu passo o olho em muuuita oferta e só deixo vir pro grupo o que parece valer a pena 😍\nSe algo não me convence, nem chega aqui. Cuidado de amiga 🥰"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Mamãeee, você sabia? 🤔💜\nDeixar a mochila do bebê já arrumadinha na porta evita aquela correria de sair de casa procurando tudo 🎒😂\nE o domingo fica bem mais leve, né?"
+    "texto": "Boa tardeee, mamis! 🌸\nPergunta rápida: qual foi a coisinha da casa ou do bebê que mais te salvou essa semana? 😂💜\nA minha seria uma bolsa bem organizada, não vivo sem 🎒"
    },
    {
     "hora": "19:00",
     "tipo": "natal",
-    "texto": "Mamis, olha o calendário aí! 🎄💜\nFaltam *11 dias* pro Natal! Que tal montar a listinha de presentes hoje, com calma, sem aquela correria de última hora? 🎁\nPode me contar o que você já tem em mente 👀"
+    "texto": "Mamãeeees, faltam *10 dias* pro Natal! 🎄💜\nQue tal anotar hoje 3 presentinhos pra família e deixar no carrinho pra decidir com calma? 🎁\nLista pequena, cabeça tranquila 🥰"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Domingão encerrando, queridas! 🌙💜\nEu fico aqui pensando: cuidar de casa, de bebê e ainda sobrar fôlego pra garimpar oferta? Vocês são demais! 👏🥹\nDescansem, que segunda tem mais achadinho 🥰"
+    "texto": "Boa noiteee, minhas queridas! 🌙💜\nSegunda vencida, mamis, palmas pra vocês 👏🥹\nVão descansar, que amanhã tem achadinho novo pra vocês 👶✨"
    }
   ]
  },
