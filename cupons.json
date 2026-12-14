@@ -1,11 +1,18 @@
 {
  "data": "2026-12-14",
- "hora": "09:15",
+ "hora": "09:16",
  "cupons": [
   {
    "tipo": "Moda Oficial",
    "valor": "R$20 OFF",
    "detalhe": "Acima de R$199",
+   "selecionados": false,
+   "oficial": true
+  },
+  {
+   "tipo": "Lojas Oficiais",
+   "valor": "30% de cashback",
+   "detalhe": "Até R$30",
    "selecionados": false,
    "oficial": true
   },
@@ -19,6 +26,7 @@
  ],
  "frases": [
   "R$20 OFF acima de R$199 (Moda Oficial)",
+  "30% de cashback até R$30 (Lojas Oficiais)",
   "R$50 OFF acima de R$450 (Tecnologia)"
  ]
 }
