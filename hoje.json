@@ -1,75 +1,75 @@
 {
- "data": "2026-12-13",
- "data_texto": "13/12 às 07h",
+ "data": "2026-12-14",
+ "data_texto": "14/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-13-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Fogão Elétrico Cooktop Portátil 1 Uma Boca Ecológico 1000w Serve para TODAS as Panelas…",
-   "preco": 55.9,
-   "preco_antigo": 129.9,
-   "desconto": 57,
+   "titulo": "Ventilador De Mesa 30cm Super Power 60w Vsp-30-b Turbo 30 Cm Preto 127v 6",
+   "preco": 129.9,
+   "preco_antigo": 290.0,
+   "desconto": 55,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB78930108?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_710232-MLA115753822462_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU3522691545?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_862851-MLB97362478637_112025-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Micro-ondas Consul 23 Litros Função Marmita - CMS23A",
-   "preco": 459.0,
-   "preco_antigo": 529.0,
-   "desconto": 13,
+   "titulo": "TV Stick 4K Android Smart TV HDMI Wi-Fi Conversor Digital Streaming Adaptador Multimídia…",
+   "preco": 148.99,
+   "preco_antigo": 300.0,
+   "desconto": 50,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB69355183?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_812872-MLA110472856286_052026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB86231655?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_685560-MLA121331984790_122026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Tênis Olympikus Academia Corrida Caminhada Macio Treino Preto 42 Br",
-   "preco": 89.88,
-   "preco_antigo": 332.9,
-   "desconto": 73,
+   "titulo": "Notebook Dell Dc15-i51334u-a50 15.6 Fhd I5 8gb 512gb Win 11",
+   "preco": 4830.0,
+   "preco_antigo": 5999.0,
+   "desconto": 19,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU5715507729?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_681186-MLB120552795659_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB70040749?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_602930-MLA111944189869_052026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Bolsa de ombro para mulheres, versátil e durável, ideal viagens diárias, compras ou…",
-   "preco": 38.99,
-   "preco_antigo": 178.0,
-   "desconto": 78,
+   "titulo": "Caixa De Som Flip7 Bluetooth Prova D'água Preta Jbl Bivolt Preto 127/220v",
+   "preco": 589.9,
+   "preco_antigo": 899.0,
+   "desconto": 34,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB80244241?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_650487-MLA118781705917_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU3212224050?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_822602-MLA84685618434_052025-F.jpg"
   }
  ]
 }
