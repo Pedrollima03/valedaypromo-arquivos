@@ -1,7 +1,21 @@
 {
- "data": "2026-12-14",
- "hora": "18:15",
+ "data": "2026-12-15",
+ "hora": "09:15",
  "cupons": [
+  {
+   "tipo": "Todas as Lojas",
+   "valor": "R$30 OFF",
+   "detalhe": "Acima de R$299",
+   "selecionados": false,
+   "oficial": false
+  },
+  {
+   "tipo": "Todas as Lojas",
+   "valor": "R$90 OFF",
+   "detalhe": "Acima de R$899",
+   "selecionados": false,
+   "oficial": false
+  },
   {
    "tipo": "Moda Oficial",
    "valor": "R$20 OFF",
@@ -10,15 +24,17 @@
    "oficial": true
   },
   {
-   "tipo": "Lojas Oficiais",
-   "valor": "30% de cashback",
-   "detalhe": "Até R$30",
+   "tipo": "Tecnologia",
+   "valor": "R$50 OFF",
+   "detalhe": "Acima de R$450",
    "selecionados": false,
-   "oficial": true
+   "oficial": false
   }
  ],
  "frases": [
+  "R$30 OFF acima de R$299 (Todas as Lojas)",
+  "R$90 OFF acima de R$899 (Todas as Lojas)",
   "R$20 OFF acima de R$199 (Moda Oficial)",
-  "30% de cashback até R$30 (Lojas Oficiais)"
+  "R$50 OFF acima de R$450 (Tecnologia)"
  ]
 }
