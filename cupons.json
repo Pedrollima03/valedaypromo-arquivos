@@ -1,14 +1,7 @@
 {
  "data": "2026-12-15",
- "hora": "09:19",
+ "hora": "18:15",
  "cupons": [
-  {
-   "tipo": "Todas as Lojas",
-   "valor": "R$30 OFF",
-   "detalhe": "Acima de R$299",
-   "selecionados": false,
-   "oficial": false
-  },
   {
    "tipo": "Todas as Lojas",
    "valor": "R$90 OFF",
@@ -25,7 +18,6 @@
   }
  ],
  "frases": [
-  "R$30 OFF acima de R$299 (Todas as Lojas)",
   "R$90 OFF acima de R$899 (Todas as Lojas)",
   "R$20 OFF acima de R$199 (Moda Oficial)"
  ]
