@@ -2,20 +2,6 @@
  "dia": "2026-12-15",
  "itens": [
   {
-   "hora": "09:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/story-0900.jpg"
-   ]
-  },
-  {
-   "hora": "11:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/story-1100.jpg"
-   ]
-  },
-  {
    "hora": "12:00",
    "tipo": "carrossel",
    "urls": [
@@ -28,7 +14,21 @@
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/slide-07.jpg",
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/slide-08.jpg"
    ],
-   "legenda": "Mudança é o que falta para você sentir aquele abraço gostoso ao entrar no seu quarto ☁️\n\n🌙 Cortina blackout pvc para um descanso sem interrupções da luz solar\n🪵 Cabeceira modular ripada para trazer aconchego imediato à parede\n🤍 Jogo lençol algodão para tocar na pele com uma suavidade sem igual\n✨ Espelho oval couro para refletir seu estilo com elegância\n🛏️ Kit mesa cabeceira para ter tudo o que você precisa sempre perto\n💄 Penteadeira suspensa luxo para organizar sua rotina de beleza com leveza\n\nSe você está planejando uma decoração de quarto nova, preparei essa seleção focada no conforto. É o tipo de achadinhos da Shopee que faz a gente se sentir em um hotel de luxo todos os dias ao deitar. Ter um espaço acolhedor reflete diretamente na nossa energia, por isso escolhi peças que trazem paz e organização para o seu refúgio pessoal.\n\nPara ver todos os detalhes que reuni hoje, é só entrar no nosso grupo Vale Day Promo Casa, procurando pelo perfil @valedaypromo.\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#inspiracao #decoracaodequarto #quartodecasal #cantinhododescanso"
+   "legenda": "Falta pouco para o seu quarto virar aquele abraço gostoso no fim do dia ☁️\n\n🌙 Cortina blackout pvc para dormir sem a luz do sol atrapalhar\n🪵 Cabeceira modular ripada para dar aconchego imediato à parede\n🤍 Jogo lençol algodão com toque macio na pele\n✨ Espelho oval couro para refletir seu estilo com elegância\n🛏️ Kit mesa cabeceira para ter tudo sempre por perto\n💄 Penteadeira suspensa luxo para organizar a rotina de beleza\n\nSeparei essa seleção pensando em conforto de verdade. Um espaço acolhedor muda a energia do dia, e cada peça aqui traz paz e organização para o seu refúgio.\n\nPara ver tudo que reuni hoje, entre no nosso grupo Vale Day Promo Casa, procurando pelo perfil @valedaypromo.\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#inspiracao #decoracaodequarto #quartodecasal #cantinhododescanso"
+  },
+  {
+   "hora": "09:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/story-0900.jpg"
+   ]
+  },
+  {
+   "hora": "11:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/story-1100.jpg"
+   ]
   },
   {
    "hora": "12:15",
@@ -45,13 +45,6 @@
    ]
   },
   {
-   "hora": "17:15",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/story-extra-1715-fralda.jpg"
-   ]
-  },
-  {
    "hora": "18:00",
    "tipo": "story",
    "urls": [
@@ -63,6 +56,13 @@
    "tipo": "story",
    "urls": [
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/story-2030.jpg"
+   ]
+  },
+  {
+   "hora": "17:15",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-15/story-extra-1715-fralda.jpg"
    ]
   }
  ]
