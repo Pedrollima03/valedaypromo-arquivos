@@ -1,58 +1,58 @@
 {
- "data": "2026-12-14",
+ "data": "2026-12-15",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Segundou, gente da casa! 😂☕\nQuem aí já acordou olhando a pilha de louça e pensando em voltar pra cama? 🙋‍♀️\nBora com calma, uma coisinha de cada vez, e eu garimpo os achados pra vocês 🏠"
+    "texto": "Terçaaa, gente da casa linda! ☕😄\nHoje o meu café esfriou três vezes porque eu fico esquecendo ele na bancada 😂\nQuem aí também? Bora que hoje eu tô de olho nos achados de cozinha pra vocês 🍳"
    },
    {
     "hora": "12:00",
-    "tipo": "bastidores",
-    "texto": "Hora do almoço, povo! 🍽️\nBastidor da casa: eu olho muita oferta e deixo passar o que não parece boa, só mando o que eu mesma compraria 😄\nE vocês, o que tão olhando pra casa essa semana? 👀🏠"
+    "tipo": "ontem_bombou",
+    "texto": "Povo, fui espiar o que rolou ontem aqui no grupo 👀🏠\nCuscuzeira, petisqueira de bambu, cabide transparente e jogo de panelas deram o que falar 😍\nSe passou batido, dá uma subidinha na conversa e confere 🛒"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tarde, povo! ☀️🏠\nVocê sabia que guardar tampa e pote juntos, já encaixados, acaba com aquela caça à tampa que sumiu? 😂\nTesta hoje e me conta se funcionou!"
+    "texto": "Boa tardeee, povo! 🌤️\nPergunta séria: qual é o *cantinho da casa* que vira depósito de tudo? 😂\nA minha é a cadeira do quarto, que virou cabideiro oficial 🙋‍♀️\nConta o seu aí!"
    },
    {
-    "hora": "19:00",
+    "hora": "18:00",
     "tipo": "natal",
-    "texto": "Faltam *10 dias* pro Natal, povo! 🎄🏠\nIsso ou aquilo: você é do time que decora a casa bem caprichada ou do time \"uma luzinha e tá bom\"? 😂✨\nConta aí pra gente!"
+    "texto": "Faltam *9 dias* pro Natal, povo! 🎄🏠\nDica de amiga: faz uma listinha rápida do que falta pra ceia e pra mesa: prato, copo, toalha 🍽️\nAnota agora e fica tranquila depois 😉"
    },
    {
-    "hora": "21:00",
+    "hora": "21:15",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo da casa! 🌙🏠\nSegunda-feira vencida, cozinha em ordem (ou quase 😂), pé pra cima!\nAmanhã tem mais achado, viu? Obrigada por estarem aqui 🥰"
+    "texto": "Boa noite, povo da casa! 🌙🏠\nPia em paz, luz apagada na cozinha e pé pra cima 🥰\nObrigada por estarem aqui comigo todo dia. Amanhã tem mais achado!"
    }
   ],
   "mamaes": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Segundou, mamis! 😅☕💜\nSe a semana começou pesada aí, respira e toma o primeiro gole de café quentinho, que você merece 🥹\nEu já tô de olho nos achadinhos de hoje pra vocês 👀🍼"
+    "texto": "Terçaaa, mamis lindas! 🌷💜\nHoje eu acordei pensando: quantas coisas a gente faz antes das 8h da manhã e ninguém aplaude, né? 😅\nEntão toma aqui meu aplauso 👏🥹 E bora que tem achadinho pra vocês hoje!"
    },
    {
     "hora": "11:30",
-    "tipo": "bastidores",
-    "texto": "Queridas, quer saber um segredinho dos bastidores? 🤫💜\nEu passo o olho em muuuita oferta e só deixo vir pro grupo o que parece valer a pena 😍\nSe algo não me convence, nem chega aqui. Cuidado de amiga 🥰"
+    "tipo": "ontem_bombou",
+    "texto": "Mamiiis, fui olhar o que rolou ontem por aqui 👀💜\nO cercadinho, a torre Montessori e o patinete com luzinha chamaram muita atenção 😍\nSe você ainda não deu uma olhada, sobe a conversa e confere com calma 🧸"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, mamis! 🌸\nPergunta rápida: qual foi a coisinha da casa ou do bebê que mais te salvou essa semana? 😂💜\nA minha seria uma bolsa bem organizada, não vivo sem 🎒"
+    "texto": "Boa tardeee, queridas! 🌸\nDesafio rapidinho: escolhe UMA gaveta de roupinha de bebê e tira só o que não serve mais. Só uma, prometo! 😂🍼\nDepois me conta se deu certo 💜"
    },
    {
     "hora": "19:00",
     "tipo": "natal",
-    "texto": "Mamãeeees, faltam *10 dias* pro Natal! 🎄💜\nQue tal anotar hoje 3 presentinhos pra família e deixar no carrinho pra decidir com calma? 🎁\nLista pequena, cabeça tranquila 🥰"
+    "texto": "Mamãeeees, faltam *9 dias* pro Natal! 🎄💜\nIsso ou aquilo: você é do time que já embrulhou tudo ou do time que embrulha na véspera de madrugada? 😂🎁\nConta aqui pra mim!"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas! 🌙💜\nSegunda vencida, mamis, palmas pra vocês 👏🥹\nVão descansar, que amanhã tem achadinho novo pra vocês 👶✨"
+    "texto": "Boa noiteee, suas lindas! 🌙💜\nTerça vencida, e vocês dando conta de tudo com esse coração enorme 🥹\nAgradeço de verdade por estarem aqui comigo. Descansem, que amanhã tem achadinho novo 👶✨"
    }
   ]
  },
