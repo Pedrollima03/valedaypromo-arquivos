@@ -1,75 +1,75 @@
 {
- "data": "2026-12-14",
- "data_texto": "14/12 às 07h",
+ "data": "2026-12-15",
+ "data_texto": "15/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-14-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Ventilador De Mesa 30cm Super Power 60w Vsp-30-b Turbo 30 Cm Preto 127v 6",
-   "preco": 129.9,
-   "preco_antigo": 290.0,
-   "desconto": 55,
+   "titulo": "Transmissor Receptor Hdmi Sem Fio Wireless 1080p Full Hd 50m Metros Transmite Espelha Tv…",
+   "preco": 266.71,
+   "preco_antigo": 499.99,
+   "desconto": 47,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU3522691545?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_862851-MLB97362478637_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB61595839?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_669480-MLA96965404169_112025-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "TV Stick 4K Android Smart TV HDMI Wi-Fi Conversor Digital Streaming Adaptador Multimídia…",
-   "preco": 148.99,
-   "preco_antigo": 300.0,
-   "desconto": 50,
+   "titulo": "Batedeira Planetária, Mondial, 700W - BP-03-P",
+   "preco": 269.9,
+   "preco_antigo": 489.9,
+   "desconto": 45,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB86231655?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_685560-MLA121331984790_122026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB18623993?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_728880-MLA99495345066_112025-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Notebook Dell Dc15-i51334u-a50 15.6 Fhd I5 8gb 512gb Win 11",
-   "preco": 4830.0,
-   "preco_antigo": 5999.0,
-   "desconto": 19,
+   "titulo": "Cooktop a Gás 4 Bocas Easy Cook Mondial BIVOLT CTG-09-4B",
+   "preco": 339.0,
+   "preco_antigo": 479.9,
+   "desconto": 29,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB70040749?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_602930-MLA111944189869_052026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB79573159?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_899833-MLA116382927156_092026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Caixa De Som Flip7 Bluetooth Prova D'água Preta Jbl Bivolt Preto 127/220v",
-   "preco": 589.9,
-   "preco_antigo": 899.0,
-   "desconto": 34,
+   "titulo": "Forno Elétrico 60L Family Grill Inox Mondial Preto/Inox 1800W FRN-60-BI",
+   "preco": 509.0,
+   "preco_antigo": 672.9,
+   "desconto": 24,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU3212224050?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_822602-MLA84685618434_052025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB65262475?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_836037-MLA110082441937_042026-F.jpg"
   }
  ]
 }
