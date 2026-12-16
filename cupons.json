@@ -1,6 +1,6 @@
 {
  "data": "2026-12-16",
- "hora": "09:16",
+ "hora": "18:16",
  "cupons": [
   {
    "tipo": "Moda Oficial",
@@ -8,17 +8,9 @@
    "detalhe": "Acima de R$199",
    "selecionados": false,
    "oficial": true
-  },
-  {
-   "tipo": "Tecnologia",
-   "valor": "R$50 OFF",
-   "detalhe": "Acima de R$450",
-   "selecionados": false,
-   "oficial": false
   }
  ],
  "frases": [
-  "R$20 OFF acima de R$199 (Moda Oficial)",
-  "R$50 OFF acima de R$450 (Tecnologia)"
+  "R$20 OFF acima de R$199 (Moda Oficial)"
  ]
 }
