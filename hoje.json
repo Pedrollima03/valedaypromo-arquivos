@@ -1,75 +1,75 @@
 {
- "data": "2026-12-15",
- "data_texto": "15/12 às 07h",
+ "data": "2026-12-16",
+ "data_texto": "16/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-15-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Transmissor Receptor Hdmi Sem Fio Wireless 1080p Full Hd 50m Metros Transmite Espelha Tv…",
-   "preco": 266.71,
-   "preco_antigo": 499.99,
-   "desconto": 47,
+   "titulo": "Kit 6 Toalha De Boca Paninho Bebe Fralda Soft Algodão Dupla",
+   "preco": 53.91,
+   "preco_antigo": 59.9,
+   "desconto": 10,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB61595839?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_669480-MLA96965404169_112025-F.jpg"
+   "link": "https://produto.mercadolivre.com.br/MLB-3718582528?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_851658-MLB117528843485_092026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Batedeira Planetária, Mondial, 700W - BP-03-P",
-   "preco": 269.9,
-   "preco_antigo": 489.9,
-   "desconto": 45,
+   "titulo": "Computador Completo Intel Core i5, 16GB RAM, SSD 256GB, Monitor 20\" LED, Windows 10 Pro…",
+   "preco": 1298.0,
+   "preco_antigo": 1634.0,
+   "desconto": 21,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB18623993?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_728880-MLA99495345066_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB38526875?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_616947-MLA116432884583_082026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Cooktop a Gás 4 Bocas Easy Cook Mondial BIVOLT CTG-09-4B",
-   "preco": 339.0,
-   "preco_antigo": 479.9,
-   "desconto": 29,
+   "titulo": "Ar Condicionado Dual Inverter LG Compact Ai 9000 Btus Frio",
+   "preco": 2329.0,
+   "preco_antigo": 2799.0,
+   "desconto": 17,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB79573159?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_899833-MLA116382927156_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB55690976?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_915000-MLA99433689578_112025-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Forno Elétrico 60L Family Grill Inox Mondial Preto/Inox 1800W FRN-60-BI",
-   "preco": 509.0,
-   "preco_antigo": 672.9,
-   "desconto": 24,
+   "titulo": "Mini Ar Condicionado Portátil Climatizador De Ar Evaporativo USB Umidificador 500ml…",
+   "preco": 69.9,
+   "preco_antigo": 79.9,
+   "desconto": 13,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB65262475?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_836037-MLA110082441937_042026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB80531749?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_875781-MLA119291804385_102026-F.jpg"
   }
  ]
 }
