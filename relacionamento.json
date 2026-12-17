@@ -1,58 +1,58 @@
 {
- "data": "2026-12-16",
+ "data": "2026-12-17",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Quartou, povo! ☕😄\nHoje eu tô de olho em achado de cozinha e organização pra vocês 🏠\nE aí, qual é a primeira tarefa da casa que você vai fingir que não viu? 😂"
+    "texto": "Quintou, gente da casa! ☕😂\nHoje abri o armário e uma tampa de pote saiu voando sozinha, juro 🙈\nBora de calma e café, que eu já tô garimpando achado de organização pra vocês 🏠"
    },
    {
-    "hora": "11:30",
-    "tipo": "isso_ou_aquilo",
-    "texto": "Isso ou aquilo, povo da casa! 🍽️😂\nPote hermético combinando tudo bonitinho ou pote de sorvete reciclado com tampa que não é dele? 🙋‍♀️\nConfessa aí, sem julgamento 🥰"
+    "hora": "12:00",
+    "tipo": "curiosidade",
+    "texto": "Gente, hora do almoço e uma curiosidade 🍽️😄\nVocê sabia que deixar as panelas empilhadas com um paninho entre elas evita arranhão e barulheira no armário? 🙌\nTesta e me conta!"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, gente da casa! 🌤️\nVocê sabia que forrar o fundo da gaveta de talheres com um paninho evita aquele barulhão e deixa tudo no lugar? 😍\nTesta e me conta se funcionou 🏠"
+    "texto": "Boa tardeee, povo! 🌤️🏠\nPergunta de amiga: qual é o item da cozinha que você mais usa e nunca troca, mesmo velhinho? 😂\nO meu é a colher de pau, não largo por nada 🥄"
    },
    {
     "hora": "18:00",
     "tipo": "natal",
-    "texto": "Faltam *8 dias* pro Natal, povo! 🎄🏠\nDesafio da noite: dá uma olhada na mesa e vê o que falta: toalha, jogo americano, jarra? 🍽️\nAnota agora e fica tranquila pra depois 😉"
+    "texto": "Faltam *7 dias* pro Natal, povo! 🎄🏠\nDesafio de hoje: conta quantas pessoas vão sentar na sua mesa e confere se tem prato e copo pra todo mundo 🍽️\nFeito isso, fica tranquila 😌"
    },
    {
     "hora": "21:15",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo da casa! 🌙🏠\nOntem teve jarra, pote hermético e ventilador de teto chamando atenção por aqui 😄\nPé pra cima, que amanhã tem mais achado 🥰"
+    "texto": "Boa noite, povo da casa! 🌙🏠\nOntem teve sofá, organizador de talheres e lustre dando o que falar por aqui 😄\nPé pra cima, que amanhã tem mais achado 🥰"
    }
   ],
   "mamaes": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Quartou, mamis! 🌞💜\nMetade da semana já foi, então pode se dar um parabéns aí 👏🥹\nHoje eu tô de olho em roupinha e itens de passeio pra vocês, vou garimpar com carinho 😍"
+    "texto": "Quintouuu, mamis! 🌻💜\nHoje acordei achando que já era sexta, e aí lembrei que ainda falta um diinha 😂\nSe você também tá nessa, vem comigo que eu garimpo as coisinhas legais pra você 🍼✨"
    },
    {
-    "hora": "12:00",
-    "tipo": "formulario",
-    "texto": "Mamiiis, um recadinho rápido 💜\nTem algum produto que você tá procurando e ainda não apareceu por aqui? 🍼\nPreenche o *formulário que está fixado no grupo* e me conta! Eu vou atrás pra você 🥰"
+    "hora": "11:30",
+    "tipo": "isso_ou_aquilo",
+    "texto": "Isso ou aquilo, queridas! 🎁😂\nVocê é do time que compra presente de criança com antecedência ou do time que descobre na véspera que faltou um? 🙋‍♀️\nConfessa aqui, sem julgamento 💜"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Bom diaaa, digo, boa tarde, queridas! 😂☀️\nVocê sabia que separar as roupinhas por tamanho em saquinhos já etiquetados poupa a maior correria na hora de trocar o bebê? 👶✨\nSe você já faz isso, me conta! Se não, fica a ideia 💜"
+    "texto": "Boa tardeee, mamães lindas! ☀️💜\nVocê sabia que deixar uma bolsinha pronta perto da porta, com o básico do passeio, salva aquela correria de última hora? 😍\nTesta e me conta se ajudou! 👶"
    },
    {
     "hora": "19:00",
     "tipo": "natal",
-    "texto": "Faltam *8 dias* pro Natal, mamis! 🎄💜\nQue tal escolher hoje UM presentinho da lista e deixar no carrinho, sem pressa? 🎁\nUm de cada vez e a cabeça fica leve 🥹"
+    "texto": "Mamãeeees, faltam *7 dias* pro Natal! 🎄💜\nUma semaninha só, gente! Que tal olhar hoje a lista de presentes e ver quem ainda falta? 🎁\nCom calma agora, a cabeça agradece depois 🥹"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Meu bem, quarta quase vencida! 🌙💜\nOntem teve legging de gestante, trocador portátil e mantinha de bebê dando o que falar por aqui 😍\nDescansem, que amanhã tem mais achadinho pra vocês 👶✨"
+    "texto": "Boa noiteee, minhas lindas! 🌙💜\nOntem teve bicicleta infantil, cercadinho e brinquedo magnético chamando atenção por aqui 😍\nDescansem, que amanhã tem achadinho novo pra vocês 👶✨"
    }
   ]
  },
