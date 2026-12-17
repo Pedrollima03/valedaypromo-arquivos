@@ -1,75 +1,75 @@
 {
- "data": "2026-12-16",
- "data_texto": "16/12 às 07h",
+ "data": "2026-12-17",
+ "data_texto": "17/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-16-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Kit 6 Toalha De Boca Paninho Bebe Fralda Soft Algodão Dupla",
-   "preco": 53.91,
-   "preco_antigo": 59.9,
-   "desconto": 10,
+   "titulo": "Fogão Cooktop Fogareiro Elétrico 2 Bocas Portátil 2500w",
+   "preco": 82.5,
+   "preco_antigo": 189.0,
+   "desconto": 56,
    "loja_nome": "Mercado Livre",
-   "link": "https://produto.mercadolivre.com.br/MLB-3718582528?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_851658-MLB117528843485_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5276480799?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_610857-MLB116966788452_092026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Computador Completo Intel Core i5, 16GB RAM, SSD 256GB, Monitor 20\" LED, Windows 10 Pro…",
-   "preco": 1298.0,
-   "preco_antigo": 1634.0,
-   "desconto": 21,
+   "titulo": "Kit 2 Ventiladores De Pedestal Oscilante 45w Silencioso",
+   "preco": 299.0,
+   "preco_antigo": 499.0,
+   "desconto": 40,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB38526875?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_616947-MLA116432884583_082026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5759721157?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_753737-MLB119123108606_112026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Ar Condicionado Dual Inverter LG Compact Ai 9000 Btus Frio",
-   "preco": 2329.0,
-   "preco_antigo": 2799.0,
-   "desconto": 17,
+   "titulo": "Fogão Elétrico de Mesa Portátil INMA com 1 Boca e Temperatura Ajustável",
+   "preco": 52.99,
+   "preco_antigo": 78.9,
+   "desconto": 33,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB55690976?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_915000-MLA99433689578_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB47407412?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_765514-MLA99596570240_122025-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Mini Ar Condicionado Portátil Climatizador De Ar Evaporativo USB Umidificador 500ml…",
-   "preco": 69.9,
-   "preco_antigo": 79.9,
-   "desconto": 13,
+   "titulo": "Ventilador de Mesa 16 Pás Turbo Preto, 40cm, 3 velocidades, Ventisol",
+   "preco": 149.0,
+   "preco_antigo": 209.9,
+   "desconto": 29,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB80531749?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_875781-MLA119291804385_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB81813280?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_958163-MLA121197033199_112026-F.jpg"
   }
  ]
 }
