@@ -1,75 +1,75 @@
 {
- "data": "2026-12-17",
- "data_texto": "17/12 às 07h",
+ "data": "2026-12-18",
+ "data_texto": "18/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-17-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Fogão Cooktop Fogareiro Elétrico 2 Bocas Portátil 2500w",
-   "preco": 82.5,
-   "preco_antigo": 189.0,
-   "desconto": 56,
+   "titulo": "Fritadeira Elétrica Industrial 1 Cuba 10l Econômica 110/220v",
+   "preco": 272.0,
+   "preco_antigo": 800.0,
+   "desconto": 66,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU5276480799?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_610857-MLB116966788452_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5191313309?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_801643-MLB120328317501_102026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Kit 2 Ventiladores De Pedestal Oscilante 45w Silencioso",
-   "preco": 299.0,
-   "preco_antigo": 499.0,
-   "desconto": 40,
+   "titulo": "Liquidificador Hit LIQ200 2,5l 800W Preto Cadence",
+   "preco": 99.0,
+   "preco_antigo": 250.0,
+   "desconto": 60,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU5759721157?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_753737-MLB119123108606_112026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB27669239?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_875842-MLA114452694071_072026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Fogão Elétrico de Mesa Portátil INMA com 1 Boca e Temperatura Ajustável",
-   "preco": 52.99,
-   "preco_antigo": 78.9,
-   "desconto": 33,
+   "titulo": "Finish Secante Para Lava-louças Abrilhantador 250ml Original",
+   "preco": 35.99,
+   "preco_antigo": 59.99,
+   "desconto": 40,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB47407412?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_765514-MLA99596570240_122025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU4349846653?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_699402-MLB123153841061_122026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Ventilador de Mesa 16 Pás Turbo Preto, 40cm, 3 velocidades, Ventisol",
-   "preco": 149.0,
-   "preco_antigo": 209.9,
-   "desconto": 29,
+   "titulo": "Geladeira Portátil 20l 12v/24v 110v/220v Quadrivolt Ônibus Caminhão Van Motorhome OLUAP",
+   "preco": 1162.0,
+   "preco_antigo": 1800.0,
+   "desconto": 35,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB81813280?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_958163-MLA121197033199_112026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB68101121?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_875915-MLA116552772646_092026-F.jpg"
   }
  ]
 }
