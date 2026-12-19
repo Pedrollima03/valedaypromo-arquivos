@@ -1,75 +1,75 @@
 {
- "data": "2026-12-18",
- "data_texto": "18/12 às 07h",
+ "data": "2026-12-19",
+ "data_texto": "19/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-19-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-19-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-19-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-19-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-18-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-19-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Fritadeira Elétrica Industrial 1 Cuba 10l Econômica 110/220v",
-   "preco": 272.0,
-   "preco_antigo": 800.0,
+   "titulo": "Defletor Para Ar Condicionado Ajustável Split 64cm A 106cm Wow World Of Wonders",
+   "preco": 34.49,
+   "preco_antigo": 99.99,
    "desconto": 66,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU5191313309?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_801643-MLB120328317501_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB85110323?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_946174-MLA121014102134_112026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Liquidificador Hit LIQ200 2,5l 800W Preto Cadence",
-   "preco": 99.0,
-   "preco_antigo": 250.0,
-   "desconto": 60,
+   "titulo": "Liquidificador Turbo Mondial 1200W L-1200 WI",
+   "preco": 164.0,
+   "preco_antigo": 289.9,
+   "desconto": 43,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB27669239?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_875842-MLA114452694071_072026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB17546811?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_830479-MLA99499453666_112025-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Finish Secante Para Lava-louças Abrilhantador 250ml Original",
-   "preco": 35.99,
-   "preco_antigo": 59.99,
-   "desconto": 40,
+   "titulo": "Controle Gamepad Joystick Celular Bluetooth Android Jogos Pc Cor Vermelho",
+   "preco": 55.98,
+   "preco_antigo": 99.98,
+   "desconto": 44,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU4349846653?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_699402-MLB123153841061_122026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB79365577?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_670387-MLA117683184805_092026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Geladeira Portátil 20l 12v/24v 110v/220v Quadrivolt Ônibus Caminhão Van Motorhome OLUAP",
-   "preco": 1162.0,
-   "preco_antigo": 1800.0,
-   "desconto": 35,
+   "titulo": "Ar Condicionado Split TCL BrezeeIn AI Branco Wi-Fi",
+   "preco": 2259.0,
+   "preco_antigo": 3566.0,
+   "desconto": 37,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB68101121?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_875915-MLA116552772646_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB75024289?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_992017-MLA113004602448_072026-F.jpg"
   }
  ]
 }
