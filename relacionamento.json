@@ -1,58 +1,53 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-20",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Sabadão, gente da casa linda! ☕😄\nHoje o plano é: faxina de leve, música alta e nada de pressa 🎶🏠\nE aí, qual vai ser a tarefa que você vai empurrar pra depois do almoço? 😂"
+    "texto": "Ô de casa, bom dia, povo! ☕🏠\nDomingo cedo tem cheiro de café e de \"depois eu arrumo isso\" 😂\nE aí, qual é o cantinho da casa que você vai fingir que não viu hoje? Eu já tô de olho em achado de cozinha pra vocês 👀"
    },
    {
     "hora": "12:00",
-    "tipo": "agradecimento",
-    "texto": "Povo, deixa eu agradecer 🥹🏠\nHoje a gente tá em 124 aqui no grupo, e eu fico feliz demais com cada um! Muita gente tá aproveitando os achados da casa, bora aproveitar também 😄\nObrigada por estarem por aqui 🧡"
+    "tipo": "bastidores",
+    "texto": "Povo, deixa eu contar um segredo do garimpo 🤫🏠\nTem dia que eu olho um monte de oferta e só deixo passar as que valem mesmo a pena ✨\nSe não me convenceu, não chega no grupo! Qualidade primeiro, sempre 😄"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, povo da casa! 🌤️\nSábado de tarde é bom pra olhar a gaveta que vive entupida 😂\nDesafio rápido: tira só 3 coisas que você nunca usa dela. Só 3! Depois me conta como foi 🙌"
+    "texto": "Boa tardinha, povo da casa! 🌤️\nVocê sabia que dá pra guardar a tábua de corte em pé, num suporte ou entre dois apoios? Seca mais rápido e libera espaço na gaveta 🙌\nTesta e me conta! 😍"
    },
    {
     "hora": "18:00",
     "tipo": "natal",
-    "texto": "Faltam *5 dias* pro Natal, povo! 🎄🏠\nPergunta de amiga: a mesa de Natal já tá pensada? Toalha, jarra, travessa... 🍽️\nAnota o que falta e deixa no carrinho, sem pressa 😉"
+    "texto": "Faltam *4 dias* pro Natal, povo! 🎄🏠\nDesafio de domingo: confere se a geladeira tem espaço pra ceia e se a louça dá pra todo mundo 🍽️\nO que faltar, anota e deixa no carrinho, sem correria. Muita gente está aproveitando os achados da casa, bora aproveitar também!"
    },
    {
     "hora": "21:15",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo da casa! 🌙🏠\nSábado de pé pra cima e cozinha em paz, merecido 🥰\nUm pedido de amiga: chama a mãe, a tia, a vizinha ou a cunhada que ama achado barato pra economizar com a gente 💛 É só encaminhar o link aqui embaixo 👇\nAmanhã tem mais achado!"
+    "texto": "Boa noite, povo da casa! 🌙🏠\nDomingo encerrado, pé pra cima e cozinha em paz 🥰\nUm pedido de amiga: chama a mãe, a tia, a sogra, a vizinha ou o marido que ama achado bom e barato pra economizar com a gente! 😍\nÉ só encaminhar o link aqui embaixo 👇 Amanhã tem mais achado! 🏠"
    }
   ],
   "mamaes": [
    {
-    "hora": "07:00",
-    "tipo": "bom_dia",
-    "texto": "Sabadouuu, mamis do meu coração! 🥱💜\nHoje o despertador descansou e o coração agradeceu 😂🥹\nSe der, toma um café quentinho com calma, que hoje o dia é mais leve. Eu fico aqui garimpando coisa boa pra vocês 👶✨"
-   },
-   {
     "hora": "11:30",
-    "tipo": "agradecimento",
-    "texto": "Queridas, um recadinho de coração 🥹💜\nHoje somos 105 mamães aqui, e eu fico toda boba com cada uma de vocês 😍\nObrigada por estarem comigo, de verdade! Muitas mamães estão aproveitando os achadinhos, bora aproveitar também 🍼"
+    "tipo": "formulario",
+    "texto": "Queridas, um lembrete de amiga! 💜\nSabe o formulário que está fixado no grupo? É lá que você me conta qual produto quer que eu vá atrás 🔎😍\nFaltou alguma coisa na sua lista? Me conta lá, que eu vou garimpar com carinho!"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, minhas mamis! ☀️💜\nVocê sabia que dá pra deixar uma caixinha só com as roupinhas que já ficaram pequenas? Na hora de passar adiante ou guardar, tá tudo num lugar só 😍\nTesta e me conta depois! 🥰"
+    "texto": "Tardezinha de domingo, mamis! 🌤️💜\nVocê sabia que separar a roupa da semana no domingo, bem rapidinho, já tira aquela correria de segunda de manhã? 🙌\nTesta hoje e me conta depois se funcionou 😍"
    },
    {
     "hora": "19:00",
     "tipo": "natal",
-    "texto": "Faltam *5 dias* pro Natal, mamães! 🎄💜\nDesafio de sábado: pega o celular e anota só UM presente que ainda falta comprar 🎁\nUm de cada vez e a cabeça fica levinha 🥹"
+    "texto": "Mamãeeees, faltam *4 dias* pro Natal! 🎄💜\nDesafio de domingo: abre a lista de presentes e risca quem já tá resolvido 🎁✅\nQuem ainda falta? Anota e deixa no carrinho com calma, sem sufoco. Muitas mamães estão aproveitando as ofertas, bora aproveitar também!"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas! 🌙💜\nSábado quase no fim, e vocês mereciam um abraço apertado 🥹\nAgora um pedido de amiga: chama a mãe, a irmã, a prima, a sogra ou aquela amiga mamãe pra economizar com a gente também 💕 Bem fácil, é só encaminhar o link aqui embaixo 👇\nDescansem, que amanhã tem mais achadinho 😘"
+    "texto": "Boa noiteee, minhas queridas! 🌙💜\nDomingo quase no fim, e vocês cuidaram de tanta gente hoje, merecem um descanso 🥹\nAgora um pedido do coração: chama a mãe, a irmã, a prima, a vizinha ou aquela amiga que adora um achadinho pra economizar com a gente! 🤗\nÉ só encaminhar o link aqui embaixo 👇 Amanhã tem mais! 💜"
    }
   ]
  },
