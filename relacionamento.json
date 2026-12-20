@@ -30,6 +30,11 @@
   ],
   "mamaes": [
    {
+    "hora": "07:00",
+    "tipo": "bom_dia",
+    "texto": "Oi, mamis lindas, bom dia! ☀️💜\nDomingo combina com café quentinho e coque despenteado, né? 😂☕\nConta aqui: qual vai ser o seu mimo de domingo? 🥰"
+   },
+   {
     "hora": "11:30",
     "tipo": "formulario",
     "texto": "Queridas, um lembrete de amiga! 💜\nSabe o formulário que está fixado no grupo? É lá que você me conta qual produto quer que eu vá atrás 🔎😍\nFaltou alguma coisa na sua lista? Me conta lá, que eu vou garimpar com carinho!"
