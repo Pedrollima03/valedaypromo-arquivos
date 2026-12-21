@@ -1,75 +1,75 @@
 {
- "data": "2026-12-20",
- "data_texto": "20/12 às 07h",
+ "data": "2026-12-21",
+ "data_texto": "21/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-20-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-20-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-20-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-20-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-20-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Batedeira Mondial Bella Massa Inox Premium 500W - B-23-NP",
-   "preco": 147.75,
-   "preco_antigo": 222.9,
-   "desconto": 34,
+   "titulo": "Ventilador de Mesa 40cm Turbo Mondial 140W NVT-40-8P-B",
+   "preco": 195.99,
+   "preco_antigo": 278.1,
+   "desconto": 30,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB16368823?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_900347-MLA119649930460_112026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB38079103?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_621031-MLA99998947401_112025-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Grill Mallory Asteria Compact Inox B96800962 - Volts Cor E Preto",
-   "preco": 130.41,
-   "preco_antigo": 207.0,
-   "desconto": 37,
+   "titulo": "Fogão A Gás Dako Supreme 5 Bocas Tc Com Tampa Bco-bivolt",
+   "preco": 1689.0,
+   "preco_antigo": 2255.0,
+   "desconto": 25,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB31972822?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_768504-MLU74991172262_032024-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB50027509?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_892283-MLA99989769433_112025-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Ar Condicionado Dual Inverter LG Compact Ai 9000 Btus Frio",
-   "preco": 2349.0,
-   "preco_antigo": 2799.0,
-   "desconto": 16,
+   "titulo": "Ar-condicionado Hw Elgin Eco Inverter Ii Wifi 12000 Btu Qf",
+   "preco": 2697.0,
+   "preco_antigo": 3596.0,
+   "desconto": 25,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB55690976?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_915000-MLA99433689578_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB37993813?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_708880-MLU78177937628_082024-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
-   "preco": 1524.0,
-   "preco_antigo": 1710.0,
-   "desconto": 11,
+   "titulo": "Creatina Max Titanium em pó Sem sabor x 300g 2 un",
+   "preco": 78.9,
+   "preco_antigo": 179.0,
+   "desconto": 56,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB59322254?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_946071-MLA100081381255_122025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB24081502?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_776821-MLA99365251528_112025-F.jpg"
   }
  ]
 }
