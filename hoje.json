@@ -1,75 +1,75 @@
 {
- "data": "2026-12-21",
- "data_texto": "21/12 às 07h",
+ "data": "2026-12-22",
+ "data_texto": "22/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-21-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Ventilador de Mesa 40cm Turbo Mondial 140W NVT-40-8P-B",
-   "preco": 195.99,
-   "preco_antigo": 278.1,
-   "desconto": 30,
+   "titulo": "Ventilador De Coluna Preto 40cm 3 Velocidades Bivolt110/220v",
+   "preco": 192.79,
+   "preco_antigo": 469.0,
+   "desconto": 59,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB38079103?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_621031-MLA99998947401_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5159688334?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_652757-MLB121753581127_112026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Fogão A Gás Dako Supreme 5 Bocas Tc Com Tampa Bco-bivolt",
-   "preco": 1689.0,
-   "preco_antigo": 2255.0,
-   "desconto": 25,
+   "titulo": "Mini Ventilador Portátil De Mão Recarregável Usb Silencioso",
+   "preco": 31.99,
+   "preco_antigo": 69.0,
+   "desconto": 54,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB50027509?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_892283-MLA99989769433_112025-F.jpg"
+   "link": "https://produto.mercadolivre.com.br/MLB-6308734226?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_755225-MLB122240152788_122026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Ar-condicionado Hw Elgin Eco Inverter Ii Wifi 12000 Btu Qf",
-   "preco": 2697.0,
-   "preco_antigo": 3596.0,
-   "desconto": 25,
+   "titulo": "Kit Pipoqueira Silicone Retrátil Pipoca Rápida no Micro-ondas Livre de BPA fácil de lavar",
+   "preco": 29.99,
+   "preco_antigo": 55.9,
+   "desconto": 46,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB37993813?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_708880-MLU78177937628_082024-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB75548837?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_665778-MLA114716723047_072026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Creatina Max Titanium em pó Sem sabor x 300g 2 un",
-   "preco": 78.9,
-   "preco_antigo": 179.0,
-   "desconto": 56,
+   "titulo": "Fogão Cooktop De Indução 4 Bocas ELT-7000IND Painel Touch Screen",
+   "preco": 669.0,
+   "preco_antigo": 1499.0,
+   "desconto": 55,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB24081502?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_776821-MLA99365251528_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB87768655?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_782566-MLA121726049536_122026-F.jpg"
   }
  ]
 }
