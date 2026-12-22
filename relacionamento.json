@@ -1,58 +1,58 @@
 {
- "data": "2026-12-21",
+ "data": "2026-12-22",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Segundou, gente da casa! ☕🏠\nHoje cedo eu olhei a pia, olhei a pia de novo e fingi que ela tava limpa 😂\nE você, qual vai ser a primeira coisa que vai arrumar hoje? Me conta! 👀"
+    "texto": "Terçou, povo da casa! ☕🏠\nA semana do Natal chegou e minha geladeira já tá pedindo socorro 😂\nBora de passo a passo: hoje, só uma prateleira organizada. Uma!\nQual vai ser a sua? 👀"
    },
    {
     "hora": "12:00",
-    "tipo": "bastidores",
-    "texto": "Povo, hora do almoço e eu aqui de olho nas ofertas 👀🍽️\nOntem teve frigideira wok, prato de pudim e liquidificador no grupo, tudo pensando na ceia e no churrasco da semana 😍\nSe passou batido, dá uma rolada pra cima e confere! 🏠"
+    "tipo": "isso_ou_aquilo",
+    "texto": "Isso ou aquilo, povo? 🍽️🏠\nMesa posta bonita, com sousplat e tudo ✨ ou prato no colo, no sofá, de pijama? 😂\nConta aqui qual é a sua e sem julgamento!\nOntem passaram por aqui jogo americano e copo de vidro, ótimos pra quem capricha na mesa 😉"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, povo da casa! 🌤️\nVocê sabia que dá pra deixar a travessa da ceia separada desde já, já lavada e no lugar certo? Na hora H, ninguém procura nada 🙌\nTesta hoje e depois me conta! 😄"
+    "texto": "Boa tardeee, povo da casa! 🌤️\nVocê sabia que dá pra separar agora as tampas e os potes que vão pra ceia? Tampa certa no pote certo, e na hora H ninguém perde 20 minutos procurando 😂🙌\nTesta hoje e depois me fala!"
    },
    {
     "hora": "18:00",
     "tipo": "natal",
-    "texto": "Faltam *3 dias* pro Natal, povo! 🎄🏠\nDesafio de segunda: conta quantas cadeiras e pratos você tem pra receber a família 🍽️\nFaltou? Anota e deixa no carrinho, que muita gente tá aproveitando os achados da casa, bora aproveitar também! 😍"
+    "texto": "Contagem regressiva, povo: *2 dias* pro Natal! 🎄🏠\nDesafio de terça: confere se a toalha de mesa tá limpa e passada 🧺\nSe faltar alguma coisa pra deixar a casa pronta, anota e deixa no carrinho com calma, que a gente continua de olho nos achados ✨"
    },
    {
     "hora": "21:15",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo da casa! 🌙🏠\nSegunda encerrada, pé pra cima e cozinha em paz 🥰\nUm pedido de amiga: chama a mãe, a irmã, a sogra, a vizinha ou o marido que ama achado barato pra economizar com a gente 💛\nEncaminha o link aqui embaixo, amanhã tem mais achado! 👇"
+    "texto": "Boa noite, povo da casa! 🌙🏠\nTerça encerrada, cozinha em paz e pé pra cima, que vocês merecem 🥰\nPedido de amiga: chama a mãe, a tia, a sogra, a vizinha ou o marido que ama achado bom pra economizar com a gente 😄\nÉ só encaminhar o link aqui embaixo 👇 Amanhã tem mais achado!"
    }
   ],
   "mamaes": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Segundou de novo, mamis?! 🥱💜\nSe o despertador tocou e você ainda tá de olho meio fechado, vem cá que eu te empresto meu café imaginário ☕😂\nSemana de Natal começando, respira que a gente faz um passinho de cada vez 🎄🥰"
+    "texto": "Terçaaa, mamis do meu coração! ☀️💜\nA semana do Natal tá a mil e eu tô aqui torcendo por vocês 🥹🎄\nBebe uma aguinha, respira fundo e vai com calma, uma coisa de cada vez 🤗\nMe conta: qual é a tarefa que mais te persegue hoje? 😂"
    },
    {
     "hora": "11:30",
-    "tipo": "isso_ou_aquilo",
-    "texto": "Isso ou aquilo, queridas? 👀💜\nPresente de Natal pra criançada: brinquedo que faz barulho 🎶 ou brinquedo pra montar e fazer bagunça? 🧩\nConta aqui qual você escolheria, eu tô curiosa! 😍"
+    "tipo": "o_que_bombou",
+    "texto": "Queridas, olha o que passou por aqui ontem 👀💜\nTeve patins infantil, boneca com cavalinho, livro sensorial de feltro e carrinho de bebê, tudo de olho no Natal 🎁\nSe algum deu aquele friozinho na barriga, volta lá no grupo e confere 😍\nMuitas mamães estão aproveitando, bora aproveitar também! 💜"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Mamãeeees, parada pra respirar! 🌤️💜\nHoje eu tô de olho nas ofertas de roupinha e brinquedo pra vocês, bem no clima de Natal 🎁\nE bebe uma aguinha agora, hein? Eu tô vigiando 😂🥰"
+    "texto": "Mamãeeees, tardezinha chegou! 🌤️💜\nVocê sabia que dá pra deixar uma sacolinha só pros embrulhos e cartõezinhos de Natal? 🎀\nNa hora de embrulhar, tá tudo no mesmo lugar e ninguém procura tesoura nem fita 😂🙌\nTesta e me conta depois! 🥰"
    },
    {
     "hora": "19:00",
     "tipo": "natal",
-    "texto": "Faltam *3 dias* pro Natal, mamães! 🎄💜\nDesafio de segunda: confere se algum presente ainda tá sem embrulho ou sem cartãozinho 🎁✨\nO que faltar, anota e deixa no carrinho, que muitas mamães estão aproveitando as ofertas, bora aproveitar também! 😍"
+    "texto": "Contagem regressiva, mamães: *2 dias* pro Natal! 🎄💜\nTô aqui com o coração acelerado, e você? 🥹\nAbre a lista de presentes e vê se tem alguém que ficou pra trás 🎁\nSe tiver, anota e deixa no carrinho com calma, que eu continuo garimpando pra vocês ✨"
    },
    {
-    "hora": "20:45",
+    "hora": "20:30",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas! 🌙💜\nSegunda vencida, e vocês deram conta de tudo com esse coração gigante 🥹\nUm pedido do coração: chama a mãe, a irmã, a prima, a sogra ou a amiga pra economizar com a gente também 🥰\nEncaminha o link aqui embaixo, amanhã tem mais achadinho! 👇💜"
+    "texto": "Boa noiteee, minhas lindas! 🌙💜\nMais um dia vencido, e olha que a semana tá puxada, viu? Vocês são demais 🥹\nPedido do coração: chama a mãe, a cunhada, a prima, a amiga do trabalho ou a vizinha pra economizar com a gente 🎁\nÉ só encaminhar o link aqui embaixo 👇 Amanhã tem mais achadinho! 😘"
    }
   ]
  },
