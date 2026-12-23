@@ -1,75 +1,75 @@
 {
- "data": "2026-12-22",
- "data_texto": "22/12 às 07h",
+ "data": "2026-12-23",
+ "data_texto": "23/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-22-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Ventilador De Coluna Preto 40cm 3 Velocidades Bivolt110/220v",
-   "preco": 192.79,
-   "preco_antigo": 469.0,
-   "desconto": 59,
+   "titulo": "Kit Teclado E Mouse Óptico Usb Com Fio Abnt2 Pc E Notebook Pholex",
+   "preco": 26.49,
+   "preco_antigo": 78.98,
+   "desconto": 66,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU5159688334?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_652757-MLB121753581127_112026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB60709618?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_704748-MLA120806001430_112026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Mini Ventilador Portátil De Mão Recarregável Usb Silencioso",
-   "preco": 31.99,
-   "preco_antigo": 69.0,
-   "desconto": 54,
+   "titulo": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria…",
+   "preco": 699.0,
+   "preco_antigo": 1599.0,
+   "desconto": 56,
    "loja_nome": "Mercado Livre",
-   "link": "https://produto.mercadolivre.com.br/MLB-6308734226?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_755225-MLB122240152788_122026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB79484492?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_879828-MLA116321124714_092026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Kit Pipoqueira Silicone Retrátil Pipoca Rápida no Micro-ondas Livre de BPA fácil de lavar",
-   "preco": 29.99,
-   "preco_antigo": 55.9,
-   "desconto": 46,
+   "titulo": "Ventilador De Coluna Mallory Chronos Preto E Dourado 40cm 127 Volts",
+   "preco": 221.15,
+   "preco_antigo": 392.04,
+   "desconto": 44,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB75548837?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_665778-MLA114716723047_072026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB23974519?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_734291-MLA114796752027_072026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Fogão Cooktop De Indução 4 Bocas ELT-7000IND Painel Touch Screen",
-   "preco": 669.0,
-   "preco_antigo": 1499.0,
-   "desconto": 55,
+   "titulo": "Fritadeira Sem Óleo 4,2l Cadence Delicook Fryer Cor Preto",
+   "preco": 185.99,
+   "preco_antigo": 399.0,
+   "desconto": 53,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB87768655?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_782566-MLA121726049536_122026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB43353591?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_792236-MLA99401874936_112025-F.jpg"
   }
  ]
 }
