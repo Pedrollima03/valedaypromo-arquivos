@@ -1,75 +1,75 @@
 {
- "data": "2026-12-23",
- "data_texto": "23/12 às 07h",
+ "data": "2026-12-24",
+ "data_texto": "24/12 às 07h",
  "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-23-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Kit Teclado E Mouse Óptico Usb Com Fio Abnt2 Pc E Notebook Pholex",
-   "preco": 26.49,
-   "preco_antigo": 78.98,
-   "desconto": 66,
+   "titulo": "Kit Chaves de Precisão Popsy 115 Peças, Profissional para Celulares e Notebooks, com…",
+   "preco": 39.9,
+   "preco_antigo": 99.99,
+   "desconto": 60,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB60709618?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_704748-MLA120806001430_112026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB75421765?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_710362-MLA114456391511_072026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria…",
-   "preco": 699.0,
-   "preco_antigo": 1599.0,
-   "desconto": 56,
+   "titulo": "Trocador De Fralda Bebê Impermeável Dobrável Menina Macio Toque Suave Luxo Lindas…",
+   "preco": 34.55,
+   "preco_antigo": 44.9,
+   "desconto": 23,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB79484492?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_879828-MLA116321124714_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB45456300?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_615093-MLA110897064188_052026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Ventilador De Coluna Mallory Chronos Preto E Dourado 40cm 127 Volts",
-   "preco": 221.15,
-   "preco_antigo": 392.04,
-   "desconto": 44,
+   "titulo": "Kit com 4 Ventiladores Repelentes para Mesa, Portáteis e sem Químicos",
+   "preco": 110.99,
+   "preco_antigo": 200.0,
+   "desconto": 45,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB23974519?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_734291-MLA114796752027_072026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB78564181?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639795-MLA117190405077_092026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Fritadeira Sem Óleo 4,2l Cadence Delicook Fryer Cor Preto",
-   "preco": 185.99,
-   "preco_antigo": 399.0,
-   "desconto": 53,
+   "titulo": "Base Carregamento Gllai Preto PS5 com Ventilador RGB Ajustável 3 Níveis",
+   "preco": 168.35,
+   "preco_antigo": 259.0,
+   "desconto": 35,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB43353591?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_792236-MLA99401874936_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB46676716?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_628376-MLA99853411625_112025-F.jpg"
   }
  ]
 }
