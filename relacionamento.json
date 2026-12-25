@@ -1,58 +1,58 @@
 {
- "data": "2026-12-24",
+ "data": "2026-12-25",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Bom diaaa, véspera de Natal na casa de vocês! 🎄☕\nAqui o café já tá no copo e a lista de coisas pra fazer tá maior que eu 😂\nBora combinar: hoje a gente faz o que dá, com calma, e o resto fica pro dia 26 🙌"
+    "texto": "FELIZ NATAAAL, povo da casa! 🎄☕🏠\nCafé na mão, cozinha ainda arrumadinha (por enquanto 😂) e a casa cheia de gente que a gente ama 🥰\nHoje a louça que se resolva, o dia é de festa. Aproveitem muito!"
    },
    {
     "hora": "12:00",
     "tipo": "o_que_bombou",
-    "texto": "Povo, hora do almoço e eu aqui espiando o que passou ontem 👀🍽️\nTeve jarra, porta ovos de geladeira, porta condimentos giratório e jogo de talheres, tudo bem a cara de cozinha pra receber gente 🏠\nMuita gente da casa tá aproveitando os achados, bora aproveitar também!"
+    "texto": "Povo, mesa farta e eu aqui espiando o que passou ontem 👀🍽️\nTeve escorredor de louça de 2 andares, tábua de frios com facas, jogo de panelas e prateleira de parede, tudo pra casa render 🏠\nMuita gente está aproveitando as ofertas, bora também quando a ceia deixar!"
    },
    {
     "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, povo da casa! 🌤️\nIsso ou aquilo da véspera: cozinha toda pronta e arrumada ✨ ou tudo no improviso e dando certo no susto? 😂\nConta aqui qual é a sua, que eu já sei que tem muita gente do susto 🙈"
+    "texto": "Boa tardeee, povo da casa! 🌤️🎄\nIsso ou aquilo pós-ceia: sobra de comida virando marmita pra semana toda ✨ ou geladeira lotada de pote sem dono? 😂\nConta aqui qual é a sua, sem julgamento!"
    },
    {
-    "hora": "18:30",
-    "tipo": "natal",
-    "texto": "Chegou a noite, povo! 🎄🏠\nPano de prato na mão, panela no fogo e a família chegando 🥰\nDesejo um Natal bem gostoso pra vocês, com mesa cheia e a louça lavada por outra pessoa 😂 Obrigada por estarem aqui comigo!"
+    "hora": "18:00",
+    "tipo": "ano_novo",
+    "texto": "Faltam *6 dias* pro Ano Novo, povo! 🎆🏠\nDesafio leve de sexta: escolhe UM cantinho da casa que você quer começar o ano arrumado e anota 📝\nA gente garimpa o resto por aqui, sem pressa 🥰"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo da casa! 🌙🏠🎄\nVéspera cumprida, pé pra cima e cozinha em paz, que vocês merecem 🥰\nPedido de amiga: chama a mãe, a tia, a sogra, a vizinha ou o marido que ama achado pra entrar no grupo também, é só encaminhar o link aqui embaixo 👇"
+    "texto": "Boa noite, povo da casa! 🌙🏠🎄\nNatal cumprido, pé pra cima e cozinha em paz, que vocês merecem 🥰\nPedido de amiga: chama a mãe, a tia, a sogra, a vizinha ou o marido que ama achado pra economizar com a gente também. É só encaminhar o link aqui embaixo 👇"
    }
   ],
   "mamaes": [
    {
     "hora": "07:30",
     "tipo": "bom_dia",
-    "texto": "Amanheceu o dia da véspera, mamis do meu coração! 🎄💜\nSe você acordou com a cabeça cheia de lista, respira: um item de cada vez, que dá tempo 🥹\nBebe uma aguinha e vai com carinho, que hoje é dia de Natal pertinho de quem a gente ama ✨"
+    "texto": "FELIZ NATAAAAL, minhas mamis lindas! 🎄💜🥹\nAcordei com o coração quentinho pensando em vocês e nessas crianças bagunçando o embrulho 🎁\nHoje o único trabalho é aproveitar a família. Que seja um dia leve e cheio de abraço ✨"
    },
    {
     "hora": "11:30",
-    "tipo": "bastidores",
-    "texto": "Queridas, pausa pro cafezinho e uma curiosidade 👀💜\nOntem passaram por aqui berço portátil, tapete de atividades, macacão e kit de mordedor, tudo pensado nos pequenos 🍼\nMuitas mamães estão aproveitando os achadinhos, bora aproveitar também! 🎁"
+    "tipo": "o_que_bombou",
+    "texto": "Queridas, pausa no peru pra uma fofoquinha 👀💜\nOntem passaram por aqui tapete tatame, xuxão de capivara, cadeirão de alimentação e bloco de montar, tudo de olho nos pequenos 🧸\nMuitas mamães estão aproveitando as ofertas, bora aproveitar também quando der um respiro 🥰"
    },
    {
-    "hora": "15:30",
+    "hora": "15:15",
     "tipo": "boa_tarde",
-    "texto": "Tardinha da véspera, mamis! 🌤️💜\nPergunta rápida: qual foi a coisa que você deixou pra última hora hoje? 😂\nPode contar, a gente não julga, a gente só ajuda a lembrar. Eu mesma já esqueci o cartãozinho de presente 🙈🎀"
+    "texto": "Tardezinha de Natal, mamis! 🌤️🎄💜\nPergunta de amiga: qual foi a melhor cena do dia até agora? Criança de pijama novo? Papel de presente voando? 😂\nConta aqui, que eu amo saber!"
    },
    {
-    "hora": "18:30",
-    "tipo": "natal",
-    "texto": "Mamãeeees, é HOJE a noite de Natal! 🎄💜\nQue a mesa de vocês fique cheia de abraço, risada e criança bagunçando tudo 🥹\nObrigada por estarem aqui comigo o ano todo, vocês são demais! ✨"
+    "hora": "18:00",
+    "tipo": "ano_novo",
+    "texto": "Mamãeeees, faltam *6 dias* pro Ano Novo! 🎆💜\nCom o Natal passando, já dá pra pensar na lista do que você quer organizar e comprar pra começar o ano com a casa e os pequenos em dia 📝\nÉ só anotar com calma, que eu continuo garimpando por aqui 🥰"
    },
    {
     "hora": "20:45",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas, e feliz véspera de Natal! 🌙🎄💜\nDescansem o coração, que o dia foi grande e vocês merecem 🥹\nUm pedido de amiga: chama a mãe, a irmã, a cunhada, a prima ou a vizinha pra economizar com a gente também, é só encaminhar o link aqui embaixo 👇💜"
+    "texto": "Boa noiteee, minhas queridas, e que Natal lindo foi o de vocês! 🌙🎄💜\nAgora é descansar o coração e o pé, que vocês mereceram 🥹\nPedido de amiga: chama a mãe, a irmã, a prima, a tia ou a cunhada pra economizar com a gente no ano que vem também, é só encaminhar o link aqui embaixo 👇💜"
    }
   ]
  },
