@@ -1,75 +1,75 @@
 {
- "data": "2026-12-24",
- "data_texto": "24/12 às 07h",
- "aviso": "🎄 ESPECIAL DE NATAL: <b>ofertas novas</b> o dia todo nos grupos",
+ "data": "2026-12-25",
+ "data_texto": "25/12 às 07h",
+ "aviso": "🔥 <b>Ofertas novas</b> o dia todo nos nossos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-24-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Kit Chaves de Precisão Popsy 115 Peças, Profissional para Celulares e Notebooks, com…",
-   "preco": 39.9,
-   "preco_antigo": 99.99,
-   "desconto": 60,
+   "titulo": "Kit 3 Secante Para Lava Louças Abrilhantador 250 Ml, Finish",
+   "preco": 104.0,
+   "preco_antigo": 169.0,
+   "desconto": 38,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB75421765?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_710362-MLA114456391511_072026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB59409388?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_932192-MLA99361035008_112025-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Trocador De Fralda Bebê Impermeável Dobrável Menina Macio Toque Suave Luxo Lindas…",
-   "preco": 34.55,
-   "preco_antigo": 44.9,
-   "desconto": 23,
+   "titulo": "Purificador De Água Efficient Electrolux Cor Preto",
+   "preco": 655.0,
+   "preco_antigo": 869.0,
+   "desconto": 25,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB45456300?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_615093-MLA110897064188_052026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB40685570?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_738129-MLA116752291813_082026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Kit com 4 Ventiladores Repelentes para Mesa, Portáteis e sem Químicos",
-   "preco": 110.99,
-   "preco_antigo": 200.0,
-   "desconto": 45,
+   "titulo": "Ar Condicionado Elétrico De Teto Caminhão 24v (inverter)",
+   "preco": 3700.0,
+   "preco_antigo": 4799.0,
+   "desconto": 23,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB78564181?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_639795-MLA117190405077_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5682276217?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_738133-MLB120371548367_102026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Base Carregamento Gllai Preto PS5 com Ventilador RGB Ajustável 3 Níveis",
-   "preco": 168.35,
-   "preco_antigo": 259.0,
-   "desconto": 35,
+   "titulo": "Fogão Mueller preto fosco 5 Bocas com mesa esmaltada e acendimento MFI5BC",
+   "preco": 1028.0,
+   "preco_antigo": 1265.0,
+   "desconto": 19,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB46676716?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_628376-MLA99853411625_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB25685879?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_733020-MLA99526762976_122025-F.jpg"
   }
  ]
 }
