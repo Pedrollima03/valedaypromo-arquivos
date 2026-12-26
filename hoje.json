@@ -1,75 +1,75 @@
 {
- "data": "2026-12-25",
- "data_texto": "25/12 às 07h",
- "aviso": "🔥 <b>Ofertas novas</b> o dia todo nos nossos grupos",
+ "data": "2026-12-26",
+ "data_texto": "26/12 às 07h",
+ "aviso": "🥂 OFERTAS DE FIM DE ANO: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-26-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-26-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-26-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-26-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-25-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-26-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Kit 3 Secante Para Lava Louças Abrilhantador 250 Ml, Finish",
-   "preco": 104.0,
-   "preco_antigo": 169.0,
-   "desconto": 38,
+   "titulo": "Ventilador De Mesa Portátil 8 Polegada Recarregável Com Bateria",
+   "preco": 163.83,
+   "preco_antigo": 399.0,
+   "desconto": 59,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB59409388?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_932192-MLA99361035008_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB76397423?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_904804-MLA115647089839_082026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Purificador De Água Efficient Electrolux Cor Preto",
-   "preco": 655.0,
-   "preco_antigo": 869.0,
-   "desconto": 25,
+   "titulo": "Amazon Firetv Stick 4k Wi-fi-6 Com Alexa Por Voz Preto",
+   "preco": 296.8,
+   "preco_antigo": 560.0,
+   "desconto": 47,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB40685570?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_738129-MLA116752291813_082026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5292060750?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_642484-MLB118923874425_102026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Ar Condicionado Elétrico De Teto Caminhão 24v (inverter)",
-   "preco": 3700.0,
-   "preco_antigo": 4799.0,
-   "desconto": 23,
+   "titulo": "Tanquinho Lavadora Roupas Semiautomática Colormaq Lcs 13kg Cor Branco",
+   "preco": 504.99,
+   "preco_antigo": 899.99,
+   "desconto": 44,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU5682276217?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_738133-MLB120371548367_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB28654464?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_997462-MLA99473450872_112025-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Fogão Mueller preto fosco 5 Bocas com mesa esmaltada e acendimento MFI5BC",
-   "preco": 1028.0,
-   "preco_antigo": 1265.0,
-   "desconto": 19,
+   "titulo": "Fogareiro Elétrico 2 Bocas Portátil Fogão Cooktop 110 E 220v",
+   "preco": 59.39,
+   "preco_antigo": 99.9,
+   "desconto": 41,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB25685879?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_733020-MLA99526762976_122025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU4123837115?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_939668-MLB122887058253_122026-F.jpg"
   }
  ]
 }
