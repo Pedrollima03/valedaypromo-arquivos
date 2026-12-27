@@ -1,58 +1,58 @@
 {
- "data": "2026-12-26",
+ "data": "2026-12-27",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Sabadouuu pós-Natal, gente da casa linda! ☕🏠\nAquela pilha de caixa de papelão e papel de embrulho na sala tá pedindo socorro, né? 😂\nBora combinar: um saco grande, dez minutinhos de som alto e a sala volta a ser sala 🎶"
+    "texto": "Domingouuu, gente da casa linda! ☕🏠\nDia de panela de arroz fofinho e almoço sem pressa, né? 😂\nBora combinar: hoje a gente faz um cantinho de cada vez, sem culpa. Eu tô aqui de olho nos achados pra vocês 👀"
    },
    {
-    "hora": "11:30",
-    "tipo": "o_que_bombou",
-    "texto": "Povo, fui bisbilhotar o que passou ontem 👀🏠\nTeve organizador de gavetas, chaleira com apito, jogo de lençol e frigideira de cerâmica, tudo bem da casa da gente 🥰\nSe algum combinou com você, é só subir o grupo e conferir ✨"
+    "hora": "12:00",
+    "tipo": "bastidores",
+    "texto": "Povo, deixa eu contar um segredinho de bastidor 🤫🏠\nTodo dia eu passo o olho em muuuita oferta e deixo passar a maioria, só mando o que acho que vale a pena pra você 🥰\nSe achar algo bom, me conta aqui, que isso me ajuda a acertar mais!"
    },
    {
-    "hora": "15:30",
+    "hora": "15:15",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, povo da casa! 🌤️\nIsso ou aquilo do sábado: faxina pesada pra começar o ano limpinho 🧽 ou sofá e série, e a faxina que se resolva amanhã? 😂\nConta aqui qual é a sua, sem julgamento 🥰"
+    "texto": "Boa tardeee, povo da casa! 🌤️\nDesafio de domingo: abre a gaveta da bagunça, tira UMA coisa que não serve mais e joga fora 😂🗑️\nUma só! Depois me conta se ficou aquela sensação de leveza ✨"
    },
    {
     "hora": "18:00",
     "tipo": "ano_novo",
-    "texto": "O ano vira em *5 dias*, povo! 🎆🏠\nDesafio leve de sábado: escolhe UM cantinho da casa que você quer começar 2027 arrumadinho e anota 📝\nE muita gente do grupo já está aproveitando as ofertas, bora aproveitar também! 🛒"
+    "texto": "Quatro dias pro ano virar, povo! 🎆🏠\nQue tal já anotar o que falta na cozinha e na casa pra começar 2027 em ordem? 📝\nA gente garimpa, você escolhe sem pressa. Muita gente do grupo já tá de olho nos achados 🥰"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo da casa! 🌙🏠\nSábado encerrado, pé pra cima e cozinha em paz 🥰\nPedido de amiga: chama a mãe, a tia, a vizinha, a cunhada ou o marido que ama achado pra economizar com a gente! Encaminha o link aqui embaixo 👇"
+    "texto": "Boa noite, povo da casa! 🌙🏠\nDomingo encerrado, pé pra cima e cozinha em paz 🥰\nPedido de amiga: chama a mãe, a tia, a vizinha, a cunhada ou o marido que ama achado pra economizar com a gente. Amanhã tem mais 🛍️\nEncaminha o link aqui embaixo 👇"
    }
   ],
   "mamaes": [
    {
     "hora": "07:30",
     "tipo": "bom_dia",
-    "texto": "Sabadinho pós-Natal, mamis do meu coração! ☀️💜\nA casa tá cheia de papel de presente e brinquedo novo espalhado, né? 😂\nRespira e começa por UM canto só: o resto espera o café esfriar 🥹☕"
+    "texto": "Domingaaao, mamis lindas do meu coração! ☀️💜\nHoje o combinado é um só: ninguém precisa dar conta de tudo 🥹\nCafezinho quente, chinelo no pé e a bagunça que espere. Eu fico por aqui garimpando pra vocês 🛍️"
    },
    {
     "hora": "11:30",
-    "tipo": "o_que_bombou",
-    "texto": "Queridas, fui espiar o que passou ontem por aqui 👀💜\nTeve pijama curtinho de bebê, bolsa de maternidade, bicicleta de equilíbrio e pato dançante, tudo pensado nos pequenos 🥹\nSe algum deles combina com a sua casa, dá uma olhadinha nos posts mais pra cima! ✨"
+    "tipo": "formulario",
+    "texto": "Queridas, recadinho de amiga 💌💜\nSe tem algum produto que você tá procurando e nunca acha, conta pra gente no formulário que está fixado no grupo 📌\nA gente lê tudo e vai atrás pra você, tá? 🥰"
    },
    {
-    "hora": "15:15",
+    "hora": "15:30",
     "tipo": "boa_tarde",
-    "texto": "Tardezinha, mamis! 🌤️💜\nPergunta de amiga: o brinquedo novo que ganhou mais atenção aí em casa foi o presente ou a caixa que veio junto? 😂📦\nConta aqui, que eu quero rir com vocês 🥰"
+    "texto": "Domingão de tarde, mamis! 🌤️💜\nIsso ou aquilo: tarde de soneca (se der!) 😴 ou aproveitar a casa quietinha pra arrumar aquela gaveta de roupinha? 😂\nConta aqui qual é a sua, eu quero saber! 👶"
    },
    {
     "hora": "18:00",
     "tipo": "ano_novo",
-    "texto": "Mamãeeees, o ano vira em *5 dias*! 🎆💜\nBora aproveitar o embalo e anotar o que vocês querem organizar e comprar pra começar 2027 com a casa e os pequenos em dia? 📝\nA gente garimpa as ofertas boas, e muitas mamães já estão aproveitando, bora aproveitar também! 🥹"
+    "texto": "Mamãeeees, o ano vira em *4 dias*! 🎆💜\nDesafio leve de domingo: anota UMA coisa pra casa ou pros pequenos que você quer ter em 2027 📝\nA gente garimpa as ofertas, você só escolhe com calma 🥰"
    },
    {
     "hora": "20:45",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas! 🌙💜\nMais um dia vencido, e vocês dando conta de tudo com carinho 🥹\nPedido do coração: chama a mãe, a irmã, a prima, a amiga ou a sogra pra economizar com a gente! Encaminha o link aqui embaixo 👇✨"
+    "texto": "Boa noiteee, minhas queridas! 🌙💜\nDomingo vencido, e vocês cuidando de todo mundo com tanto carinho 🥹\nPedido do coração: chama a mãe, a irmã, a prima, a cunhada ou a amiga pra economizar junto com a gente, tá? Amanhã tem mais achadinho 👶🛍️\nEncaminha o link aqui embaixo 👇"
    }
   ]
  },
