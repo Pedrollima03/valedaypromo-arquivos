@@ -1,75 +1,75 @@
 {
- "data": "2026-12-27",
- "data_texto": "27/12 às 07h",
+ "data": "2026-12-28",
+ "data_texto": "28/12 às 07h",
  "aviso": "🥂 OFERTAS DE FIM DE ANO: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-27-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-27-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-27-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-27-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-27-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Fogão Itatiaia Electra Glass Plus de 5 Bocas Branco com Mesa de Vidro e Bivolt",
-   "preco": 953.91,
-   "preco_antigo": 1589.0,
-   "desconto": 40,
+   "titulo": "Ventilador Portátil Hivento 30W com 2 Baterias e Luz LED",
+   "preco": 209.76,
+   "preco_antigo": 460.0,
+   "desconto": 54,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB54494363?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_747997-MLA99928289845_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB60709398?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_714540-MLA117498017419_092026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Mixer de mão portátil com 8 velocidades, 3 em 1, em inox, 800 W, Kookin KNHB1008…",
-   "preco": 136.59,
-   "preco_antigo": 199.0,
-   "desconto": 31,
+   "titulo": "Transformador 7000va 220 Para 110 110v 220v Bivolt Conversor Adaptador De Voltagem 127v…",
+   "preco": 319.99,
+   "preco_antigo": 450.0,
+   "desconto": 29,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB56096848?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_751457-MLA96190877768_102025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB27074801?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_657071-MLA99589716178_122025-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Purificador De Àgua Ibbl Due Electronic Full Range Branco Bivolt",
-   "preco": 499.9,
-   "preco_antigo": 750.0,
-   "desconto": 33,
+   "titulo": "Pote Organizador Geladeira 8 Divisórias Removíveis Com Alça",
+   "preco": 48.99,
+   "preco_antigo": 78.99,
+   "desconto": 38,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB67408394?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_913710-MLA109787271817_032026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU5233704871?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_710031-MLB118037937319_092026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Celular Smartphone Realme Note 80s 128gb 4gb Ram Dual Sim Bateria 6000mah Ultrafino 7,94…",
-   "preco": 901.55,
-   "preco_antigo": 1099.0,
-   "desconto": 18,
+   "titulo": "Micro-ondas MI41S Inox Espelhado Painel Integrado 31 litros Electrolux",
+   "preco": 706.74,
+   "preco_antigo": 869.0,
+   "desconto": 19,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB67629858?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_887482-MLA110120223633_042026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB18363110?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_918244-MLA99483224372_112025-F.jpg"
   }
  ]
 }
