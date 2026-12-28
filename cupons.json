@@ -1,16 +1,16 @@
 {
  "data": "2026-12-28",
- "hora": "17:23",
+ "hora": "18:15",
  "cupons": [
   {
-   "tipo": "Tecnologia",
-   "valor": "R$50 OFF",
-   "detalhe": "Acima de R$450",
+   "tipo": "Lojas Oficiais",
+   "valor": "20% de cashback",
+   "detalhe": "Até R$20",
    "selecionados": false,
-   "oficial": false
+   "oficial": true
   }
  ],
  "frases": [
-  "R$50 OFF acima de R$450 (Tecnologia)"
+  "20% de cashback até R$20 (Lojas Oficiais)"
  ]
 }
