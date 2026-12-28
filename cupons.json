@@ -1,6 +1,6 @@
 {
  "data": "2026-12-28",
- "hora": "18:15",
+ "hora": "18:16",
  "cupons": [
   {
    "tipo": "Lojas Oficiais",
@@ -8,9 +8,17 @@
    "detalhe": "Até R$20",
    "selecionados": false,
    "oficial": true
+  },
+  {
+   "tipo": "Lojas Oficiais",
+   "valor": "30% de cashback",
+   "detalhe": "Até R$30",
+   "selecionados": false,
+   "oficial": true
   }
  ],
  "frases": [
-  "20% de cashback até R$20 (Lojas Oficiais)"
+  "20% de cashback até R$20 (Lojas Oficiais)",
+  "30% de cashback até R$30 (Lojas Oficiais)"
  ]
 }
