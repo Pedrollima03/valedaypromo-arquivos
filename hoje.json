@@ -1,75 +1,75 @@
 {
- "data": "2026-12-28",
- "data_texto": "28/12 às 07h",
+ "data": "2026-12-29",
+ "data_texto": "29/12 às 07h",
  "aviso": "🥂 OFERTAS DE FIM DE ANO: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-28-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Ventilador Portátil Hivento 30W com 2 Baterias e Luz LED",
-   "preco": 209.76,
-   "preco_antigo": 460.0,
-   "desconto": 54,
+   "titulo": "Mixer Elgin Turbo Chef 3 em 1 de 200W para Bater e Triturar",
+   "preco": 99.96,
+   "preco_antigo": 143.36,
+   "desconto": 30,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB60709398?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_714540-MLA117498017419_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB18709031?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_789820-MLA120869090881_112026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Transformador 7000va 220 Para 110 110v 220v Bivolt Conversor Adaptador De Voltagem 127v…",
-   "preco": 319.99,
-   "preco_antigo": 450.0,
-   "desconto": 29,
+   "titulo": "Máquina de Lavar Electrolux Efficient 12kg Branca Compacta, Econômica e Pré-diluição…",
+   "preco": 1842.0,
+   "preco_antigo": 2249.0,
+   "desconto": 18,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB27074801?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_657071-MLA99589716178_122025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB78620289?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_853894-MLA115393712018_082026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Pote Organizador Geladeira 8 Divisórias Removíveis Com Alça",
-   "preco": 48.99,
-   "preco_antigo": 78.99,
-   "desconto": 38,
+   "titulo": "Micro-ondas Electrolux Efficient 20L Branco Função Descongelar e Receitas Pré-Programadas…",
+   "preco": 445.23,
+   "preco_antigo": 539.0,
+   "desconto": 17,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU5233704871?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_710031-MLB118037937319_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB76780230?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676177-MLA116180493260_092026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Micro-ondas MI41S Inox Espelhado Painel Integrado 31 litros Electrolux",
-   "preco": 706.74,
-   "preco_antigo": 869.0,
-   "desconto": 19,
+   "titulo": "Britânia Ar Condicionado Portátil PRIME12FO Energia Elétrica - Branco",
+   "preco": 2431.0,
+   "preco_antigo": 2873.0,
+   "desconto": 15,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB18363110?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_918244-MLA99483224372_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB80139462?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_664640-MLA116998990090_102026-F.jpg"
   }
  ]
 }
