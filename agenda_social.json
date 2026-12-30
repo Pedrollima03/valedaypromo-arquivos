@@ -2,6 +2,20 @@
  "dia": "2026-12-30",
  "itens": [
   {
+   "hora": "09:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-30/story-0900.jpg"
+   ]
+  },
+  {
+   "hora": "11:00",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-30/story-1100.jpg"
+   ]
+  },
+  {
    "hora": "12:00",
    "tipo": "carrossel",
    "urls": [
@@ -17,20 +31,6 @@
    "legenda": "Encontrei aquela roupa perfeita que faz o espelho te abraçar toda vez que você passa por ele 🪞\n\n👗 Vestido curto estampado com caimento leve para você rodopiar e sentir a brisa no rosto\n👟 Tênis gladiador elástico para caminhar o dia todo com os pés nas nuvens\n👖 Calça wide leg jeans com modelagem que desenha o corpo e traz liberdade\n👕 Kit camisas polo zíper com toque macio e aconchego puro\n🕶️ Óculos solar sem aro com um charme que parece cena de cinema\n👜 Bolsa nylon impermeável para carregar tudo sem medo de chuva ou correria\n\nSeparar bolsas e acessórios junto com os melhores achadinhos da Shopee virou minha terapia favorita 💜\n\nPara garantir os seus favoritos, entra no nosso grupo Vale Day Promo Ofertas, é só procurar no perfil @valedaypromo 🔎\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#achadosdasemana #estilo #acessoriosfemininos #bolsas"
   },
   {
-   "hora": "09:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-30/story-0900.jpg"
-   ]
-  },
-  {
-   "hora": "11:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-30/story-1100.jpg"
-   ]
-  },
-  {
    "hora": "12:15",
    "tipo": "story",
    "urls": [
@@ -38,10 +38,24 @@
    ]
   },
   {
+   "hora": "13:45",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-30/story-grupo-1345.jpg"
+   ]
+  },
+  {
    "hora": "15:00",
    "tipo": "story",
    "urls": [
     "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-30/story-1500.jpg"
+   ]
+  },
+  {
+   "hora": "16:30",
+   "tipo": "story",
+   "urls": [
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2026-12-30/story-grupo-1630.jpg"
    ]
   },
   {
