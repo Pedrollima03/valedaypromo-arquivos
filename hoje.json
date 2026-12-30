@@ -1,75 +1,75 @@
 {
- "data": "2026-12-29",
- "data_texto": "29/12 às 07h",
+ "data": "2026-12-30",
+ "data_texto": "30/12 às 07h",
  "aviso": "🥂 OFERTAS DE FIM DE ANO: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-29-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Mixer Elgin Turbo Chef 3 em 1 de 200W para Bater e Triturar",
-   "preco": 99.96,
-   "preco_antigo": 143.36,
-   "desconto": 30,
+   "titulo": "Mini Ventilador Portátil De Clip Usb Recarregável Sem Hélice",
+   "preco": 39.99,
+   "preco_antigo": 79.99,
+   "desconto": 50,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB18709031?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_789820-MLA120869090881_112026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU6128004578?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_963377-MLB122867261947_122026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Máquina de Lavar Electrolux Efficient 12kg Branca Compacta, Econômica e Pré-diluição…",
-   "preco": 1842.0,
-   "preco_antigo": 2249.0,
-   "desconto": 18,
+   "titulo": "Kit 6 Toalha De Boca Paninho Bebe Fralda Soft Algodão Dupla",
+   "preco": 53.91,
+   "preco_antigo": 59.9,
+   "desconto": 10,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB78620289?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_853894-MLA115393712018_082026-F.jpg"
+   "link": "https://produto.mercadolivre.com.br/MLB-3718582528?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_851658-MLB117528843485_092026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Micro-ondas Electrolux Efficient 20L Branco Função Descongelar e Receitas Pré-Programadas…",
-   "preco": 445.23,
-   "preco_antigo": 539.0,
-   "desconto": 17,
+   "titulo": "Xiaomi Redmi 15 Dual Sim 128gb 6gb Ram , Cor Preto",
+   "preco": 1656.0,
+   "preco_antigo": 2588.0,
+   "desconto": 36,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB76780230?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_676177-MLA116180493260_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB62589900?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721044-MLA99233178334_112025-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Britânia Ar Condicionado Portátil PRIME12FO Energia Elétrica - Branco",
-   "preco": 2431.0,
-   "preco_antigo": 2873.0,
-   "desconto": 15,
+   "titulo": "Notebook Gamer Acer Nitro V 15 com Placa NVIDIA GeForce RTX 4050 6GB Processador Intel…",
+   "preco": 5669.0,
+   "preco_antigo": 7999.0,
+   "desconto": 29,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB80139462?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_664640-MLA116998990090_102026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB72018722?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_925980-MLA118254320859_092026-F.jpg"
   }
  ]
 }
