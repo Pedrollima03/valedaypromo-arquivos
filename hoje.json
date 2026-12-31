@@ -1,75 +1,75 @@
 {
- "data": "2026-12-30",
- "data_texto": "30/12 às 07h",
+ "data": "2026-12-31",
+ "data_texto": "31/12 às 07h",
  "aviso": "🥂 OFERTAS DE FIM DE ANO: <b>ofertas novas</b> o dia todo nos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-31-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-31-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-31-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-31-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-30-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2026-12-31-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Mini Ventilador Portátil De Clip Usb Recarregável Sem Hélice",
-   "preco": 39.99,
-   "preco_antigo": 79.99,
-   "desconto": 50,
+   "titulo": "Purificador De Agua Ibbl Fr600 Exclusive Prata",
+   "preco": 854.99,
+   "preco_antigo": 1529.0,
+   "desconto": 44,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU6128004578?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_963377-MLB122867261947_122026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB28253431?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_652148-MLA116651125387_082026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Kit 6 Toalha De Boca Paninho Bebe Fralda Soft Algodão Dupla",
-   "preco": 53.91,
-   "preco_antigo": 59.9,
-   "desconto": 10,
+   "titulo": "Tablet VAIO TL12 8GB 128GB Octa-Core Tela AMOLED 12.6” 2.5K com Teclado de Conexão…",
+   "preco": 2422.0,
+   "preco_antigo": 4399.0,
+   "desconto": 45,
    "loja_nome": "Mercado Livre",
-   "link": "https://produto.mercadolivre.com.br/MLB-3718582528?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_851658-MLB117528843485_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB53149831?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_758813-MLA120435641096_112026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Xiaomi Redmi 15 Dual Sim 128gb 6gb Ram , Cor Preto",
-   "preco": 1656.0,
-   "preco_antigo": 2588.0,
-   "desconto": 36,
+   "titulo": "iPhone 17e 256GB Rosa-palido - Distribuidor Autorizado",
+   "preco": 4748.0,
+   "preco_antigo": 5799.0,
+   "desconto": 18,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB62589900?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_721044-MLA99233178334_112025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB1066130043?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_917582-MLA107265224260_032026-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Notebook Gamer Acer Nitro V 15 com Placa NVIDIA GeForce RTX 4050 6GB Processador Intel…",
-   "preco": 5669.0,
-   "preco_antigo": 7999.0,
-   "desconto": 29,
+   "titulo": "Freezer Horizontal Metalfrio Inverter DA550IF de Dupla Ação 543L Bivolt Branco",
+   "preco": 3609.0,
+   "preco_antigo": 4341.0,
+   "desconto": 17,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB72018722?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_925980-MLA118254320859_092026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB36233931?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_933243-MLA99993112587_112025-F.jpg"
   }
  ]
 }
