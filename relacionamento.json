@@ -1,58 +1,58 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "grupos": {
   "casa": [
    {
     "hora": "07:00",
     "tipo": "bom_dia",
-    "texto": "Último dia do ano, povo da casa! ☕🎆\nA pia já tá olhando pra mim, mas hoje ela espera 😂\nCombinado: arruma só o cantinho que vai aparecer na hora da ceia, o resto vira problema de 2027 🏠\nBora que o dia é longo!"
+    "texto": "Feliz 2027, povo da casa! ☕🎉\nAcordou e a cozinha tá parecendo pós-festa? Respira, ela espera 😂\nCombinado do primeiro dia: só lava o que vai usar, o resto é problema de amanhã 🏠\nQue o ano venha com casa em paz!"
    },
    {
     "hora": "10:30",
-    "tipo": "agradecimento",
-    "texto": "Povo, antes do ano acabar, preciso agradecer 🥹🏠\nAgora a gente é *105 pessoas* na casa, e eu fico feliz demais de garimpar achado pra vocês ✨\nObrigada por 2026, tamo junto! 🧡"
+    "tipo": "conversa",
+    "texto": "Povo, pergunta rápida 👀🏠\nQual cantinho da casa você quer deixar bonito em 2027? Cozinha, quarto, sala, varal? 🧺\nEu já tô de olho nos achados pra ajudar a gastar pouco 😄\nConta aqui o seu!"
    },
    {
     "hora": "15:15",
     "tipo": "boa_tarde",
-    "texto": "Boa tardeee, povo da casa! 🌤️\nIsso ou aquilo pro Réveillon: casa arrumadinha pra receber 🧹 ou luz baixa e ninguém repara na bagunça? 😂\nConta aqui o seu time, que eu tô curiosa!"
+    "texto": "Boa tardeee, povo da casa! 🌤️\nIsso ou aquilo de feriado: sobra da ceia no almoço 🍲 ou pedir delivery e descansar? 😂\nConta aqui o seu time, que eu tô curiosa!"
    },
    {
     "hora": "18:00",
-    "tipo": "ano_novo",
-    "texto": "É *hoje* que o ano vira, povo! 🎆🏠\nAnota UM desejo de casa pra 2027: um armário organizado, uma cozinha nova no capricho, o que for 📝\nA gente continua garimpando, você escolhe sem pressa."
+    "tipo": "bastidores",
+    "texto": "Povo, deixa eu contar um segredinho 🤫🏠\nO garimpo não tira folga nem em feriado: a gente segue olhando oferta e só deixa passar as boas ✨\nEm 2027 a ideia é a mesma: achado bom, sem você perder tempo procurando 🧡"
    },
    {
     "hora": "21:00",
     "tipo": "boa_noite",
-    "texto": "Boa noite, povo da casa! 🌙🏠\nÚltima noite do ano, ceia na mesa e pé pra cima 🥂🎆\nPedido de amiga: chama a mãe, a tia, a vizinha, a cunhada ou o marido que ama achado bom pra economizar com a gente em 2027 💛\nEncaminha o link aqui embaixo! 👇"
+    "texto": "Boa noite, povo da casa! 🌙🏠\nPrimeiro dia do ano cumprido, pé pra cima e cozinha em paz 🥰\nPedido de amiga: chama a mãe, a tia, a vizinha, a cunhada ou o marido que ama achado bom pra começar 2027 economizando com a gente 💛\nEncaminha o link aqui embaixo! 👇"
    }
   ],
   "mamaes": [
    {
     "hora": "07:30",
     "tipo": "bom_dia",
-    "texto": "ÚLTIMO DIA DO ANOOO, mamis do meu coração! 🎆💜\nRespira, toma aquele cafezinho e lembra: você deu conta de um ano inteiro 🥹\nHoje o combinado é leve: faz o que dá e deixa o resto pro ano novo resolver 😂\nTô aqui com vocês, beijo grande! 😘"
+    "texto": "FELIZ 2027, mamis lindaaas! 🎉💜\nPrimeiro dia do ano e a gente acordou meio zonza da virada, né? 🥱😂\nCombinado de amiga: hoje é dia de devagarinho, cafezinho e zero cobrança 🥰\nQue o ano novo venha leve pra você e pros pequenos! 🍼✨"
    },
    {
     "hora": "10:30",
-    "tipo": "agradecimento",
-    "texto": "Queridas, deixa eu agradecer antes do ano acabar 🥹💜\nAgora a gente é *91 mamães* aqui, e cada uma que fica faz o garimpo valer a pena ✨\nObrigada por estarem comigo em 2026, vocês são demais! 🍼💕"
+    "tipo": "conversa",
+    "texto": "Mamiiis, me conta 👀💜\nQual foi a primeira coisa que você pensou em organizar em 2027? 📝\nEu sei que tem gente querendo começar pela gaveta de roupinha, e tá certíssima 😂\nConta aqui, quero saber!"
    },
    {
     "hora": "15:15",
     "tipo": "boa_tarde",
-    "texto": "Tardezinha de Réveillon, mamis! 🌤️💜\nPergunta de amiga: qual é a coisinha que você mais quer *ter* em 2027? 😍\nPode ser pequena, tipo uma gaveta arrumada ou uma noite inteira de descanso 😂\nConta aqui, que eu quero torcer por você!"
+    "texto": "Boa tardeee, minhas queridas! 🌤️💜\nIsso ou aquilo de feriado: sofá e soneca 🛋️ ou arrumar a casa já no primeiro dia do ano? 😂\nConta aqui o seu time, que eu tô curiosa!"
    },
    {
     "hora": "18:00",
-    "tipo": "ano_novo",
-    "texto": "Mamãeeees, é HOJE que o ano vira! 🎆💜\nSepara a roupinha do pequeno, ajeita o cantinho e já deixa o coração pronto 🥂\nEm 2027 a gente continua garimpando ofertas pra você escolher com calma 🛍️"
+    "tipo": "formulario",
+    "texto": "Queridas, um recadinho de amiga 💜\nSe tem algum produto que você procura e ainda não passou por aqui, conta no formulário que está fixado no grupo 📝\nA gente vai atrás pra você em 2027 🛍️✨"
    },
    {
     "hora": "20:45",
     "tipo": "boa_noite",
-    "texto": "Boa noiteee, minhas queridas! 🌙💜\nÚltima noite do ano e eu só queria dizer: que orgulho de cada uma de vocês 🥹🎆\nPedido do coração: chama a mãe, a irmã, a prima, a amiga ou a sogra pra começar 2027 economizando com a gente 💕\nEncaminha o link aqui embaixo! 👇"
+    "texto": "Boa noiteee, minhas lindas! 🌙💜\nPrimeiro dia de 2027 vencido, e você já tá de parabéns só por chegar até aqui 🥹✨\nPedido do coração: chama a mãe, a irmã, a prima, a amiga ou a cunhada pra economizar junto com a gente neste ano que começou 💕\nEncaminha o link aqui embaixo! 👇"
    }
   ]
  },
