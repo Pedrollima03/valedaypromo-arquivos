@@ -1,75 +1,75 @@
 {
- "data": "2027-01-01",
- "data_texto": "01/01 às 07h",
- "aviso": "🧡 SHOPEE 1.1: <b>ofertas novas</b> o dia todo nos grupos",
+ "data": "2027-01-02",
+ "data_texto": "02/01 às 07h",
+ "aviso": "🔥 <b>Ofertas novas</b> o dia todo nos nossos grupos",
  "fuso_agenda": "America/Manaus",
  "agenda": [
   {
    "hora": "10:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-01-achados.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-02-achados.jpg",
    "tipo": "achados"
   },
   {
    "hora": "12:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-01-p1.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-02-p1.jpg",
    "tipo": "produto 1"
   },
   {
    "hora": "15:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-01-p2.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-02-p2.jpg",
    "tipo": "produto 2"
   },
   {
    "hora": "18:00",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-01-p3.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-02-p3.jpg",
    "tipo": "produto 3"
   },
   {
    "hora": "20:30",
-   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-01-p4.jpg",
+   "imagem": "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/s/2027-01-02-p4.jpg",
    "tipo": "produto 4"
   }
  ],
  "produtos": [
   {
    "n": 1,
-   "titulo": "Lixeira Antiodor Fraldas Bebe Lixo Magico Banheiro Anti Odor",
-   "preco": 131.91,
-   "preco_antigo": 205.0,
-   "desconto": 36,
+   "titulo": "Ventilador De Mesa Cadence Fresh Mini Vtr310 - 127v",
+   "preco": 165.43,
+   "preco_antigo": 350.0,
+   "desconto": 53,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU3853327995?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_997098-MLB124783881117_122026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/up/MLBU6403240207?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_952896-MLB124403072617_122026-F.jpg"
   },
   {
    "n": 2,
-   "titulo": "Circulador De Ar Ventilador Coluna 100w Alta Rotação 3 Pás",
-   "preco": 219.0,
-   "preco_antigo": 498.0,
-   "desconto": 56,
+   "titulo": "Smart TV Rig Vizzion 50\" 4K LED com Google TV e Dolby Audio",
+   "preco": 2099.0,
+   "preco_antigo": 3199.0,
+   "desconto": 34,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/up/MLBU6319792585?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_677426-MLB122119904656_122026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB81048040?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_707891-MLA118580356652_102026-F.jpg"
   },
   {
    "n": 3,
-   "titulo": "Smart Tv Tcl 55 Polegadas Qled 4k T6c Wifi Bluetooth Google Tv Tela Hva E Hdr10+ 55t6c",
-   "preco": 2596.0,
-   "preco_antigo": 5199.0,
-   "desconto": 50,
+   "titulo": "Ventilador Oscilante De Parede Ventisol New 3 Pás 50cm 1300rpm Preto",
+   "preco": 200.49,
+   "preco_antigo": 251.9,
+   "desconto": 20,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB47845899?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_657072-MLA114584519748_082026-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB29501704?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_982835-MLA99411691912_112025-F.jpg"
   },
   {
    "n": 4,
-   "titulo": "Fogão Elétrico Portátil De Mesa Cooktop 2 Bocas 2000w Aço Inoxidável Fe2000 Oz",
-   "preco": 98.0,
-   "preco_antigo": 244.62,
-   "desconto": 60,
+   "titulo": "Lava e Seca 11,5kg Titanium Slim Midea Conectada",
+   "preco": 3759.0,
+   "preco_antigo": 4659.0,
+   "desconto": 19,
    "loja_nome": "Mercado Livre",
-   "link": "https://www.mercadolivre.com.br/p/MLB41980611?matt_word=valedaysite&matt_tool=69701274",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_604792-MLA99553814136_122025-F.jpg"
+   "link": "https://www.mercadolivre.com.br/p/MLB77261172?matt_word=valedaysite&matt_tool=69701274",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_2X_691815-MLA114757714036_082026-F.jpg"
   }
  ]
 }
