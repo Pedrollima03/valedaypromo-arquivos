@@ -1,101 +1,59 @@
 {
- "dia": "2027-01-01",
+ "dia": "2027-01-02",
  "itens": [
   {
    "hora": "09:00",
    "tipo": "story",
    "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-0900.jpg"
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/story-0900.jpg"
    ]
   },
   {
    "hora": "11:00",
    "tipo": "story",
    "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-1100.jpg"
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/story-1100.jpg"
    ]
   },
   {
    "hora": "12:00",
    "tipo": "carrossel",
    "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/slide-01.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/slide-02.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/slide-03.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/slide-04.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/slide-05.jpg",
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/slide-06.jpg"
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/slide-01.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/slide-02.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/slide-03.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/slide-04.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/slide-05.jpg",
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/slide-06.jpg"
    ],
-   "legenda": "Já percebeu como a iluminação certa muda totalmente o resultado daquela produção caprichada? 💡\n\n✨ Espelho led jateado para enxergar cada detalhe com nitidez\n🌸 Kit corporal florat red para deixar a pele perfumada o dia todo\n🌿 Kit body splash masculino para garantir um frescor marcante\n💄 Penteadeira camarim com led para organizar seus produtos de maquiagem favoritos\n\nEsses achadinhos da Shopee deixam o quarto com cara de camarim profissional.\n\nPara garantir os seus, entra no nosso grupo Vale Day Promo Ofertas que está lá no perfil @valedaypromo.\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#achadinhos #belezafeminina #makeup #cuidadoscomapele"
+   "legenda": "Entrar no seu banheiro e sentir aquela paz de spa particular muda o seu dia 🛁\n\n✨ Espelho mirano paris bisotê para ampliar o espaço com muita elegância\n🌿 Organizador prateleira 3 andares para manter tudo no lugar sem esforço\n🎄 Porta sabonete líquido natalino para dar aquele toque festivo na pia\n🤍 Espelho redondo com alça couro para trazer charme imediato à parede\n\nQuem diria que detalhes tão simples mudam tanto a nossa rotina. Deixar a sua decoração de banheiro aconchegante ficou fácil com esses achadinhos da Shopee.\n\nVenha garantir os seus queridinhos direto no nosso grupo Vale Day Promo Casa, é só procurar no perfil @valedaypromo.\n\nPosso ganhar uma comissão pelos achados daqui, sem custo nenhum pra você 💜\n#achados #banheirodecorado #spaemcasa #lavabo"
   },
   {
    "hora": "12:15",
    "tipo": "story",
    "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-1215.jpg"
-   ]
-  },
-  {
-   "hora": "13:45",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-grupo-1345.jpg"
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/story-1215.jpg"
    ]
   },
   {
    "hora": "15:00",
    "tipo": "story",
    "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-1500.jpg"
-   ]
-  },
-  {
-   "hora": "16:30",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-grupo-1630.jpg"
-   ]
-  },
-  {
-   "hora": "17:15",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-extra-1715-fralda.jpg"
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/story-1500.jpg"
    ]
   },
   {
    "hora": "18:00",
    "tipo": "story",
    "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-1800.jpg"
-   ]
-  },
-  {
-   "hora": "19:45",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-grupo-1945.jpg"
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/story-1800.jpg"
    ]
   },
   {
    "hora": "20:30",
    "tipo": "story",
    "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-2030.jpg"
-   ]
-  },
-  {
-   "hora": "21:30",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-grupo-2130.jpg"
-   ]
-  },
-  {
-   "hora": "22:00",
-   "tipo": "story",
-   "urls": [
-    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-01/story-extra-2200-top5.jpg"
+    "https://raw.githubusercontent.com/Pedrollima03/valedaypromo-arquivos/main/c/2027-01-02/story-2030.jpg"
    ]
   }
  ]
